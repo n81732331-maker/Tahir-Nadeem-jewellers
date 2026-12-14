@@ -28,7 +28,7 @@
   var STYLES = `
   .tnj-header{
     position:sticky;top:0;z-index:1000;
-    background:#0b1f4b;
+    background:#00132e;
     border-bottom:1px solid rgba(201,164,76,.45);
   }
   .tnj-header .tnj-wrap{
