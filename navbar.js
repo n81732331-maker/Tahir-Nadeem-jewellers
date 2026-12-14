@@ -28,9 +28,8 @@
   var STYLES = `
   .tnj-header{
     position:sticky;top:0;z-index:1000;
-    background:rgba(255,255,255,.95);
-    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-    border-bottom:1px solid #e6e2d8;
+    background:#0b1f4b;
+    border-bottom:1px solid rgba(201,164,76,.45);
   }
   .tnj-header .tnj-wrap{
     max-width:1240px;margin:0 auto;padding:14px 24px;
@@ -39,27 +38,27 @@
   .tnj-logo{display:flex;align-items:center;text-decoration:none;}
   .tnj-logo img{height:46px;width:auto;object-fit:contain;}
   .tnj-logo .fallback{
-    font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;color:#0b1f4b;line-height:1;
+    font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;color:#e2c47a;line-height:1;
   }
   .tnj-nav{display:flex;justify-content:center;gap:30px;}
   .tnj-nav a{
     font-size:12px;letter-spacing:.16em;text-transform:uppercase;
-    color:#0b1f4b;font-weight:500;padding:6px 0;text-decoration:none;
+    color:#fff;font-weight:500;padding:6px 0;text-decoration:none;
     border-bottom:1px solid transparent;transition:.25s ease;
   }
   .tnj-nav a:hover{color:#c9a44c;border-bottom-color:#c9a44c;}
   .tnj-head-cta{display:flex;align-items:center;gap:12px;}
   .tnj-head-cta .btn-call{
     display:inline-flex;align-items:center;gap:9px;
-    background:#0b1f4b;color:#fff;padding:11px 18px;border-radius:999px;
+    background:#c9a44c;color:#0b1f4b;padding:11px 18px;border-radius:999px;
     font-size:11.5px;letter-spacing:.14em;font-weight:500;
     white-space:nowrap;text-decoration:none;transition:.3s ease;
   }
-  .tnj-head-cta .btn-call:hover{background:#c9a44c;color:#0b1f4b;}
+  .tnj-head-cta .btn-call:hover{background:#e2c47a;color:#0b1f4b;}
   .tnj-burger{
-    display:none;background:none;border:1px solid #e6e2d8;border-radius:10px;
+    display:none;background:none;border:1px solid rgba(201,164,76,.6);border-radius:10px;
     width:44px;height:44px;align-items:center;justify-content:center;
-    font-size:18px;color:#0b1f4b;cursor:pointer;
+    font-size:18px;color:#e2c47a;cursor:pointer;
   }
   .tnj-mobile{
     position:fixed;top:0;right:0;bottom:0;width:min(86vw,340px);background:#fff;
