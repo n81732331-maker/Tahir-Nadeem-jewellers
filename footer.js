@@ -4,6 +4,7 @@
    - #tnjFooter ke andar footer inject karta hai
    - Current year auto-update
    - Back-to-top button
+   - Brand logo added
 ========================================================= */
 
 (function () {
@@ -22,7 +23,8 @@
     facebook:   'https://www.facebook.com/p/Tahir-Nadeem-Jewellers-TNJ-100057260208189',
     instagram:  '',   // Instagram link yahan likhein
     mapUrl:     'https://www.google.com/maps?q=Chaper+Bazar+Rd+Chakwal',
-    since:      1995  // sahi saal confirm karein
+    since:      1995, // sahi saal confirm karein
+    logo:       'https://ambassadorexecutive.online/wp-content/uploads/2026/12/logo.jpeg'
   };
 
   /* ---------- Styles ---------- */
@@ -59,10 +61,21 @@
     gap:20px;flex-wrap:wrap;
   }
   .tnj-footer-brand{
+    display:flex;align-items:center;gap:14px;
+  }
+  .tnj-footer-logo{
+    width:56px;height:56px;border-radius:50%;
+    object-fit:cover;
+    border:2px solid var(--gold);
+    background:#fff;
+    box-shadow:0 6px 18px rgba(0,0,0,.35);
+    flex:none;
+  }
+  .tnj-footer-brand-text{
     font-family:'Cormorant Garamond',Georgia,serif;
     font-size:1.8rem;line-height:1;letter-spacing:.03em;color:var(--gold-2);
   }
-  .tnj-footer-brand small{
+  .tnj-footer-brand-text small{
     display:block;font-family:'Montserrat',sans-serif;
     font-size:9px;letter-spacing:.36em;text-transform:uppercase;
     color:var(--gold);margin-top:6px;font-weight:500;
@@ -138,7 +151,8 @@
   @media (max-width:640px){
     .tnj-footer-grid{grid-template-columns:1fr;gap:30px;padding:38px 0 30px;}
     .tnj-footer-top{flex-direction:column;align-items:flex-start;gap:18px;}
-    .tnj-footer-brand{font-size:1.55rem;}
+    .tnj-footer-brand-text{font-size:1.55rem;}
+    .tnj-footer-logo{width:48px;height:48px;}
     .tnj-top-btn{right:14px;bottom:128px;}
   }
   `;
@@ -164,14 +178,21 @@
       ? `<li><i class="fa-solid fa-envelope"></i><a href="mailto:${CONFIG.email}">${CONFIG.email}</a></li>`
       : '';
 
+    const logoHTML = CONFIG.logo
+      ? `<img class="tnj-footer-logo" src="${CONFIG.logo}" alt="${CONFIG.brand} logo" loading="lazy" onerror="this.style.display='none'">`
+      : '';
+
     return `
     <footer class="tnj-footer">
       <div class="tnj-footer-wrap">
 
         <div class="tnj-footer-top">
           <div class="tnj-footer-brand">
-            ${CONFIG.brand}
-            <small>Since ${CONFIG.since}</small>
+            ${logoHTML}
+            <div class="tnj-footer-brand-text">
+              ${CONFIG.brand}
+              <small>Since ${CONFIG.since}</small>
+            </div>
           </div>
           <div class="tnj-footer-social" aria-label="Social media">
             ${social(CONFIG.facebook, 'fa-facebook-f', 'Facebook')}
