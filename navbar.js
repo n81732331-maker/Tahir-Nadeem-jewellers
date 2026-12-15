@@ -1,6 +1,7 @@
 /* =========================================================
    TNJ NAVBAR - navbar.js
    Injects navbar HTML into #tnjHeader + drawer logic
+   + Brand logo updated
 ========================================================= */
 
 (function () {
@@ -17,7 +18,7 @@
 
   /* ---------- Config ---------- */
   var CONFIG = {
-    logo:       'https://certain-palevioletred-finch-70.hostingersite.com/wp-content/uploads/2026/12/cd9d85ce-6a48-4198-9460-2a5ad20f1e97.png',
+    logo:       'https://ambassadorexecutive.online/wp-content/uploads/2026/12/logo.jpeg',
     phone:      '+923131701029',
     phoneLabel: '0313 1701029',
     facebook:   'https://www.facebook.com/p/Tahir-Nadeem-Jewellers-TNJ-100057260208189',
