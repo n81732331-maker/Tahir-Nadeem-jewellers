@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tahir Nadeem Jewellers | Chakwal's House of Gold & Diamonds</title>
-<meta name="description" content="Tahir Nadeem Jewellers (TNJ) — Chakwal's trusted jewelry store in Sarafa Bazar. 21K & 22K gold, diamond jewellery, bridal sets, custom designs & old gold exchange at the best price.">
+<meta name="description" content="Tahir Nadeem Jewellers (TNJ) — Chakwal's trusted house of gold & diamonds. Bridal sets, 21K & 22K gold, diamond jewellery, watches & old gold exchange.">
 <meta name="theme-color" content="#0b1f4b">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
 <style>
 /* =========================================================
-   TNJ THEME — BLUE + GOLD
+   TNJ — PREMIUM THEME (Blue + Gold)
 ========================================================= */
 :root{
   --navy:#0b1f4b;
@@ -28,10 +28,8 @@
   --line:#e6e2d8;
   --bg:#ffffff;
   --bg-soft:#f8f6f0;
-  --white:#ffffff;
-  --shadow:0 18px 50px rgba(11,31,75,.12);
-  --radius:14px;
   --max:1240px;
+  --radius:16px;
 }
 
 *{box-sizing:border-box;}
@@ -47,220 +45,130 @@ body{
 h1,h2,h3,h4{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;margin:0;}
 a{text-decoration:none;color:inherit;}
 img{max-width:100%;display:block;}
-button{font-family:inherit;}
 
-/* ---------- Utility ---------- */
-.tnj-wrap{max-width:var(--max);margin:0 auto;padding:0 24px;}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px;}
 .eyebrow{
-  font-size:11px;letter-spacing:.4em;text-transform:uppercase;
-  color:var(--gold);font-weight:500;margin-bottom:14px;
+  font-size:11px;letter-spacing:.42em;text-transform:uppercase;
+  color:var(--gold);font-weight:600;margin-bottom:14px;
 }
 .section-title{
-  font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.08;
-  color:var(--navy);
+  font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.06;color:var(--navy);
 }
 .section-title em{font-style:italic;color:var(--gold);}
 .section-sub{
-  color:var(--muted);font-size:.92rem;line-height:1.8;
+  color:var(--muted);font-size:.93rem;line-height:1.85;
   max-width:620px;margin-top:14px;
 }
 .center{text-align:center;}
 .center .section-sub{margin-left:auto;margin-right:auto;}
-.rule{width:64px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:22px 0;}
+.rule{
+  width:64px;height:1px;margin:22px 0;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);
+}
 .center .rule{margin-left:auto;margin-right:auto;}
 
 /* =========================================================
-   HERO — black until video ready
+   TOP STRIP
 ========================================================= */
-.tnj-hero{
-  position:relative;
-  height:100svh;
-  min-height:600px;
-  overflow:hidden;
-  background:#000;
-  isolation:isolate;
+.topbar{
+  background:var(--navy);color:var(--gold-soft);
+  font-size:11.5px;letter-spacing:.06em;padding:9px 0;
 }
-.tnj-hero__video{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position:center;
-  z-index:0;
-  transform:scale(1.02);
-  opacity:0;
-  transition:opacity .6s ease;
+.topbar .wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;
 }
-.tnj-hero__video.is-ready{opacity:1;}
+.topbar a{color:var(--gold-soft);}
+.topbar a:hover{color:var(--gold-2);}
+.topbar .stars{color:var(--gold-2);letter-spacing:2px;}
+.topbar i{margin-right:6px;color:var(--gold);}
 
-.tnj-hero__overlay{
-  position:absolute;
-  inset:0;
-  z-index:1;
-  pointer-events:none;
-  background:linear-gradient(
-    180deg,
-    rgba(6,15,38,.55) 0%,
-    rgba(6,15,38,.18) 32%,
-    rgba(6,15,38,.26) 60%,
-    rgba(6,15,38,.82) 100%
-  );
+/* =========================================================
+   HERO — VIDEO (black until ready)
+========================================================= */
+.hero{
+  position:relative;height:100svh;min-height:640px;
+  overflow:hidden;background:#000;isolation:isolate;
+  display:flex;align-items:center;justify-content:center;
 }
-.tnj-hero__overlay::after{
-  content:"";
-  position:absolute;
-  inset:0;
-  background:radial-gradient(ellipse at center,transparent 48%,rgba(0,0,0,.42) 100%);
+.hero__video{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;object-position:center;z-index:0;
+  opacity:0;transition:opacity .8s ease;
 }
-
-.tnj-hero__content{
-  position:relative;
-  z-index:2;
-  height:100%;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  padding:120px 24px 90px;
-  color:#fff;
+.hero__video.is-ready{opacity:1;}
+.hero__overlay{
+  position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(6,15,38,.55) 0%,rgba(6,15,38,.25) 35%,rgba(6,15,38,.55) 70%,rgba(6,15,38,.92) 100%);
 }
-
-.tnj-hero__eyebrow{
-  font-family:'Montserrat',sans-serif;
-  font-size:11px;
-  font-weight:500;
-  letter-spacing:.42em;
-  text-transform:uppercase;
-  color:#e2c47a;
-  margin:0 0 20px;
-  opacity:0;
-  animation:tnjFadeUp .9s cubic-bezier(.22,.61,.36,1) .15s forwards;
+.hero__overlay::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse at center,transparent 45%,rgba(0,0,0,.5) 100%);
 }
-
-.tnj-hero__title{
-  font-family:'Cormorant Garamond',Georgia,serif;
-  font-weight:500;
-  font-size:clamp(2.4rem,6.6vw,5.4rem);
-  line-height:1.04;
-  letter-spacing:.01em;
-  margin:0 0 18px;
-  text-shadow:0 2px 30px rgba(0,0,0,.4);
-  opacity:0;
-  animation:tnjFadeUp 1s cubic-bezier(.22,.61,.36,1) .28s forwards;
+.hero__content{
+  position:relative;z-index:2;text-align:center;
+  padding:0 24px;max-width:900px;color:#fff;
 }
-.tnj-hero__title em{font-style:italic;color:#e2c47a;}
-
-.tnj-hero__rule{
-  width:64px;
-  height:1px;
-  margin:0 0 26px;
-  background:linear-gradient(90deg,transparent,#e2c47a,transparent);
-  opacity:0;
-  animation:tnjFadeUp .9s cubic-bezier(.22,.61,.36,1) .38s forwards;
+.hero__eyebrow{
+  font-size:11px;letter-spacing:.45em;text-transform:uppercase;
+  color:var(--gold-2);font-weight:500;margin-bottom:20px;
+  opacity:0;animation:heroUp .9s cubic-bezier(.22,.61,.36,1) .15s forwards;
 }
-
-.tnj-hero__sub{
-  font-family:'Montserrat',sans-serif;
-  font-weight:300;
-  font-size:clamp(.82rem,1.5vw,1rem);
-  line-height:1.8;
-  letter-spacing:.06em;
-  max-width:580px;
-  margin:0 0 36px;
-  color:rgba(255,255,255,.9);
-  opacity:0;
-  animation:tnjFadeUp 1s cubic-bezier(.22,.61,.36,1) .46s forwards;
+.hero__title{
+  font-size:clamp(2.4rem,7vw,5.4rem);line-height:1.02;letter-spacing:.01em;
+  color:#fff;text-shadow:0 4px 40px rgba(0,0,0,.45);
+  opacity:0;animation:heroUp 1s cubic-bezier(.22,.61,.36,1) .28s forwards;
 }
-
-.tnj-hero__actions{
-  display:flex;
-  flex-wrap:wrap;
-  gap:16px;
-  justify-content:center;
-  opacity:0;
-  animation:tnjFadeUp 1s cubic-bezier(.22,.61,.36,1) .58s forwards;
+.hero__title em{font-style:italic;color:var(--gold-2);}
+.hero__rule{
+  width:70px;height:1px;margin:26px auto;
+  background:linear-gradient(90deg,transparent,var(--gold-2),transparent);
+  opacity:0;animation:heroUp .9s cubic-bezier(.22,.61,.36,1) .38s forwards;
 }
-
-/* Buttons */
-.tnj-btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:10px;
-  padding:15px 34px;
-  border-radius:0;
-  font-family:'Montserrat',sans-serif;
-  font-size:11.5px;
-  font-weight:500;
-  letter-spacing:.22em;
-  text-transform:uppercase;
-  cursor:pointer;
-  transition:all .35s ease;
-  border:1px solid transparent;
+.hero__sub{
+  font-weight:300;font-size:clamp(.85rem,1.5vw,1rem);line-height:1.85;
+  letter-spacing:.04em;color:rgba(255,255,255,.88);
+  max-width:600px;margin:0 auto 34px;
+  opacity:0;animation:heroUp 1s cubic-bezier(.22,.61,.36,1) .46s forwards;
+}
+.hero__actions{
+  display:flex;gap:14px;justify-content:center;flex-wrap:wrap;
+  opacity:0;animation:heroUp 1s cubic-bezier(.22,.61,.36,1) .58s forwards;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:14px 28px;border-radius:0;
+  font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;
+  letter-spacing:.24em;text-transform:uppercase;cursor:pointer;
+  transition:all .35s ease;border:1px solid transparent;
   text-decoration:none;
 }
-.tnj-btn--gold{background:#c9a44c;color:#0b1f4b;border-color:#c9a44c;}
-.tnj-btn--gold:hover{background:#e2c47a;border-color:#e2c47a;transform:translateY(-2px);}
-.tnj-btn--ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
-.tnj-btn--ghost:hover{background:#fff;color:#0b1f4b;border-color:#fff;}
-.tnj-btn--navy{background:var(--navy);color:#fff;border-color:var(--navy);}
-.tnj-btn--navy:hover{background:var(--gold);color:var(--navy);border-color:var(--gold);}
+.btn--gold{background:var(--gold);color:var(--navy);border-color:var(--gold);}
+.btn--gold:hover{background:var(--gold-2);border-color:var(--gold-2);transform:translateY(-2px);}
+.btn--ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn--ghost:hover{background:#fff;color:var(--navy);border-color:#fff;}
+.btn--navy{background:var(--navy);color:#fff;border-color:var(--navy);}
+.btn--navy:hover{background:var(--gold);color:var(--navy);border-color:var(--gold);}
 
-.tnj-hero__scroll{
-  position:absolute;
-  z-index:2;
-  left:50%;
-  bottom:26px;
+.hero__scroll{
+  position:absolute;z-index:2;left:50%;bottom:26px;
   transform:translateX(-50%);
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  gap:8px;
-  color:rgba(255,255,255,.78);
-  font-size:9px;
-  letter-spacing:.32em;
-  text-transform:uppercase;
-  text-decoration:none;
-  opacity:0;
-  animation:tnjFadeUp 1s ease 1s forwards;
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  color:rgba(255,255,255,.75);font-size:9px;letter-spacing:.32em;
+  text-transform:uppercase;opacity:0;
+  animation:heroUp 1s ease 1.1s forwards;
 }
-.tnj-hero__scroll span{
-  width:1px;
-  height:42px;
+.hero__scroll span{
+  width:1px;height:42px;
   background:linear-gradient(180deg,rgba(255,255,255,.9),transparent);
-  animation:tnjScrollLine 2s ease-in-out infinite;
-  transform-origin:top;
+  animation:scrollLine 2s ease-in-out infinite;transform-origin:top;
 }
 
-.tnj-hero__mute{
-  position:absolute;
-  z-index:2;
-  right:24px;
-  bottom:24px;
-  width:42px;
-  height:42px;
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  border-radius:50%;
-  background:rgba(11,31,75,.4);
-  border:1px solid rgba(255,255,255,.35);
-  color:#fff;
-  font-size:14px;
-  cursor:pointer;
-  backdrop-filter:blur(6px);
-  -webkit-backdrop-filter:blur(6px);
-  transition:.3s ease;
-}
-.tnj-hero__mute:hover{background:rgba(201,164,76,.85);border-color:#c9a44c;}
-
-@keyframes tnjFadeUp{
+@keyframes heroUp{
   from{opacity:0;transform:translateY(26px);}
   to{opacity:1;transform:translateY(0);}
 }
-@keyframes tnjScrollLine{
+@keyframes scrollLine{
   0%{transform:scaleY(0);opacity:0;}
   35%{transform:scaleY(1);opacity:1;}
   100%{transform:scaleY(1);opacity:0;}
@@ -269,314 +177,644 @@ button{font-family:inherit;}
 /* =========================================================
    TRUST STRIP
 ========================================================= */
-.tnj-trust{
-  background:var(--navy);color:#fff;padding:34px 0;position:relative;
+.trust{
+  background:var(--navy);color:#fff;padding:36px 0;
+  position:relative;
 }
-.tnj-trust::before{
+.trust::before{
   content:"";position:absolute;top:0;left:0;right:0;height:2px;
   background:linear-gradient(90deg,transparent,var(--gold),transparent);
 }
-.tnj-trust .tnj-wrap{
-  display:grid;grid-template-columns:repeat(4,1fr);gap:22px;text-align:center;
+.trust-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:22px;
+  text-align:center;
 }
-.tnj-trust .item i{font-size:22px;color:var(--gold-2);margin-bottom:10px;display:block;}
-.tnj-trust .item h4{
-  font-family:'Montserrat',sans-serif;font-size:12px;letter-spacing:.16em;
-  text-transform:uppercase;font-weight:600;margin-bottom:4px;color:#fff;
+.trust-item i{
+  font-size:22px;color:var(--gold-2);margin-bottom:10px;display:block;
 }
-.tnj-trust .item p{font-size:11px;letter-spacing:.06em;color:rgba(255,255,255,.65);margin:0;}
+.trust-item h4{
+  font-family:'Montserrat',sans-serif;font-size:12px;
+  letter-spacing:.16em;text-transform:uppercase;font-weight:600;
+  margin-bottom:4px;color:#fff;
+}
+.trust-item p{
+  font-size:11px;letter-spacing:.06em;color:rgba(255,255,255,.65);margin:0;
+}
 
 /* =========================================================
-   ABOUT
+   ABOUT / HERITAGE
 ========================================================= */
-.tnj-about{padding:100px 0;background:var(--bg);}
-.tnj-about .grid{
+.about{padding:110px 0;background:var(--bg);}
+.about-grid{
   display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;
 }
-.tnj-about__media{position:relative;}
-.tnj-about__media img{
-  width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius);
-  box-shadow:var(--shadow);
+.about-media{position:relative;}
+.about-media img{
+  width:100%;aspect-ratio:4/5;object-fit:cover;
+  border-radius:var(--radius);box-shadow:0 24px 60px rgba(11,31,75,.14);
 }
-.tnj-about__media .badge{
-  position:absolute;left:-20px;bottom:32px;
-  background:var(--navy);color:#fff;padding:20px 24px;border-radius:var(--radius);
-  box-shadow:0 16px 40px rgba(11,31,75,.3);border:1px solid rgba(201,164,76,.4);
+.about-media .badge{
+  position:absolute;left:-24px;bottom:32px;
+  background:var(--navy);color:#fff;
+  padding:22px 26px;border-radius:var(--radius);
+  border:1px solid rgba(201,164,76,.4);
+  box-shadow:0 20px 50px rgba(11,31,75,.35);
 }
-.tnj-about__media .badge strong{
-  font-family:'Cormorant Garamond',serif;font-size:2.2rem;line-height:1;
-  color:var(--gold-2);display:block;
+.about-media .badge strong{
+  display:block;font-family:'Cormorant Garamond',serif;
+  font-size:2.4rem;line-height:1;color:var(--gold-2);
 }
-.tnj-about__media .badge span{
-  font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;
-  color:rgba(255,255,255,.8);margin-top:6px;display:block;
+.about-media .badge span{
+  display:block;font-size:9.5px;letter-spacing:.24em;
+  text-transform:uppercase;color:rgba(255,255,255,.8);margin-top:6px;
 }
-.tnj-about__body p{color:var(--muted);font-size:.92rem;line-height:1.9;margin:0 0 16px;}
-.tnj-about__stats{display:flex;gap:34px;margin-top:32px;flex-wrap:wrap;}
-.tnj-about__stats .stat strong{
-  font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--navy);line-height:1;display:block;
+.about-body p{
+  color:var(--muted);font-size:.93rem;line-height:1.9;margin:0 0 16px;
 }
-.tnj-about__stats .stat span{
+.about-stats{
+  display:flex;gap:36px;margin-top:34px;flex-wrap:wrap;
+}
+.about-stats .stat strong{
+  display:block;font-family:'Cormorant Garamond',serif;
+  font-size:2.2rem;color:var(--navy);line-height:1;
+}
+.about-stats .stat span{
   font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);
 }
 
 /* =========================================================
-   COLLECTIONS
+   BRIDAL WEDDING COLLECTION (Premium Section)
 ========================================================= */
-.tnj-collections{padding:100px 0;background:var(--bg-soft);}
-.tnj-collections .grid{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px;
-}
-.tnj-card{
-  position:relative;border-radius:var(--radius);overflow:hidden;
-  background:#fff;box-shadow:0 10px 30px rgba(11,31,75,.08);
-  transition:transform .4s ease,box-shadow .4s ease;
-}
-.tnj-card:hover{transform:translateY(-8px);box-shadow:0 24px 50px rgba(11,31,75,.16);}
-.tnj-card__img{
-  width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .8s ease;
-}
-.tnj-card:hover .tnj-card__img{transform:scale(1.06);}
-.tnj-card__body{
-  position:absolute;inset:auto 0 0 0;padding:26px 22px 22px;
-  background:linear-gradient(180deg,transparent,rgba(11,31,75,.92));
+.bridal{
+  position:relative;
+  padding:120px 0;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(201,164,76,.10), transparent 45%),
+    linear-gradient(180deg,#0b1f4b 0%,#102a63 60%,#163a84 100%);
   color:#fff;
+  overflow:hidden;
 }
-.tnj-card__body h3{font-size:1.5rem;margin-bottom:4px;}
-.tnj-card__body p{
-  font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;
-  color:var(--gold-2);margin:0;
+.bridal::before{
+  content:"";position:absolute;inset:0;opacity:.06;
+  background-image:
+    radial-gradient(circle at 80% 10%, #e2c47a 0, transparent 40%),
+    radial-gradient(circle at 10% 90%, #e2c47a 0, transparent 40%);
+  pointer-events:none;
 }
-.tnj-card__body .link{
-  display:inline-flex;align-items:center;gap:8px;margin-top:12px;
-  font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#fff;
-  border-bottom:1px solid var(--gold);padding-bottom:3px;
+.bridal .wrap{position:relative;z-index:2;}
+.bridal-head{
+  text-align:center;max-width:700px;margin:0 auto 66px;
 }
-.tnj-card__body .link:hover{color:var(--gold-2);}
+.bridal-head .eyebrow{color:var(--gold-2);}
+.bridal-head h2{
+  font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.05;color:#fff;
+}
+.bridal-head h2 em{font-style:italic;color:var(--gold-2);}
+.bridal-head .rule{
+  margin:24px auto;width:80px;
+  background:linear-gradient(90deg,transparent,var(--gold-2),transparent);
+}
+.bridal-head p{
+  color:rgba(255,255,255,.78);font-size:.95rem;line-height:1.85;
+  margin:0 auto;max-width:580px;
+}
+
+/* Premium bridal grid */
+.bridal-grid{
+  display:grid;grid-template-columns:1.3fr 1fr 1fr;
+  gap:24px;
+}
+.bridal-card{
+  position:relative;border-radius:20px;overflow:hidden;
+  min-height:460px;display:flex;flex-direction:column;justify-content:flex-end;
+  padding:34px 30px 30px;color:#fff;
+  border:1px solid rgba(201,164,76,.4);
+  isolation:isolate;
+  transition:transform .5s ease,box-shadow .5s ease,border-color .5s ease;
+}
+.bridal-card:hover{
+  transform:translateY(-8px);
+  border-color:var(--gold-2);
+  box-shadow:0 35px 70px rgba(0,0,0,.45);
+}
+.bridal-card--tall{grid-row:span 2;min-height:auto;}
+.bridal-card__bg{
+  position:absolute;inset:0;z-index:-2;
+  background-size:cover;background-position:center;
+  transition:transform 1s ease,filter .6s ease;
+  filter:brightness(.6) contrast(1.05);
+}
+.bridal-card:hover .bridal-card__bg{
+  transform:scale(1.08);
+  filter:brightness(.65) contrast(1.05);
+}
+.bridal-card__shade{
+  position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(6,15,38,.2) 0%,rgba(6,15,38,.55) 50%,rgba(6,15,38,.95) 100%);
+}
+.bridal-card__tag{
+  font-size:10px;letter-spacing:.34em;text-transform:uppercase;
+  color:var(--gold-2);font-weight:600;margin-bottom:10px;
+}
+.bridal-card__title{
+  font-size:clamp(1.7rem,2.8vw,2.4rem);line-height:1.06;color:#fff;
+  margin-bottom:10px;
+}
+.bridal-card__title em{font-style:italic;color:var(--gold-2);}
+.bridal-card__desc{
+  font-size:12.5px;line-height:1.75;color:rgba(255,255,255,.82);
+  margin:0 0 18px;max-width:320px;
+}
+.bridal-card__cta{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:11px 20px;border-radius:999px;
+  border:1px solid var(--gold-2);color:var(--gold-2);
+  background:rgba(6,15,38,.4);
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  font-weight:600;align-self:flex-start;
+  transition:all .35s ease;
+  backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+}
+.bridal-card__cta:hover{
+  background:var(--gold-2);color:var(--navy);border-color:var(--gold-2);
+}
+.bridal-card__badge{
+  position:absolute;top:22px;left:22px;
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 14px;border-radius:999px;
+  background:rgba(6,15,38,.55);
+  border:1px solid var(--gold-2);
+  color:var(--gold-2);font-size:10px;letter-spacing:.22em;
+  text-transform:uppercase;font-weight:600;
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+}
+
+/* =========================================================
+   BRIDAL WEDDING COLLECTION — NEW SECTION
+========================================================= */
+.bridal-wedding{
+  position:relative;
+  padding:120px 0;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(201,164,76,.12), transparent 45%),
+    radial-gradient(circle at 10% 85%, rgba(201,164,76,.08), transparent 45%),
+    linear-gradient(180deg,#0b1f4b 0%,#102a63 55%,#163a84 100%);
+  color:#fff;
+  overflow:hidden;
+}
+.bridal-wedding::before{
+  content:"";
+  position:absolute;inset:0;opacity:.05;
+  background-image:
+    radial-gradient(circle at 20% 20%, #e2c47a 0, transparent 35%),
+    radial-gradient(circle at 80% 80%, #e2c47a 0, transparent 35%);
+  pointer-events:none;
+}
+.bridal-wedding .wrap{position:relative;z-index:2;}
+
+/* Header */
+.bw-head{
+  text-align:center;max-width:780px;margin:0 auto 66px;
+}
+.bw-head .eyebrow{color:var(--gold-2);}
+.bw-head h2{
+  font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.04;color:#fff;
+  margin:0;
+}
+.bw-head h2 em{font-style:italic;color:var(--gold-2);}
+.bw-head .rule{
+  margin:24px auto;width:80px;
+  background:linear-gradient(90deg,transparent,var(--gold-2),transparent);
+}
+.bw-head p.bw-sub{
+  color:rgba(255,255,255,.82);font-size:1rem;line-height:1.85;
+  margin:0 auto;max-width:640px;font-weight:300;
+  letter-spacing:.02em;
+}
+
+/* Grid */
+.bw-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:26px;
+}
+
+/* Card */
+.bw-card{
+  position:relative;
+  border-radius:20px;
+  overflow:hidden;
+  min-height:440px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  padding:34px 30px 30px;
+  color:#fff;
+  border:1px solid rgba(201,164,76,.4);
+  isolation:isolate;
+  transition:transform .5s ease,box-shadow .5s ease,border-color .5s ease;
+}
+.bw-card:hover{
+  transform:translateY(-8px);
+  border-color:var(--gold-2);
+  box-shadow:0 35px 70px rgba(0,0,0,.45);
+}
+.bw-card__bg{
+  position:absolute;inset:0;z-index:-2;
+  background-size:cover;background-position:center;
+  transition:transform 1s ease,filter .6s ease;
+  filter:brightness(.55) contrast(1.05) saturate(1.05);
+}
+.bw-card:hover .bw-card__bg{
+  transform:scale(1.08);
+  filter:brightness(.62) contrast(1.05) saturate(1.1);
+}
+.bw-card__shade{
+  position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(6,15,38,.15) 0%,rgba(6,15,38,.5) 45%,rgba(6,15,38,.95) 100%);
+}
+.bw-card__badge{
+  position:absolute;top:22px;left:22px;
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 14px;border-radius:999px;
+  background:rgba(6,15,38,.55);
+  border:1px solid var(--gold-2);
+  color:var(--gold-2);font-size:10px;letter-spacing:.22em;
+  text-transform:uppercase;font-weight:600;
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+}
+.bw-card__tag{
+  font-size:10px;letter-spacing:.34em;text-transform:uppercase;
+  color:var(--gold-2);font-weight:600;margin-bottom:10px;
+}
+.bw-card__title{
+  font-size:clamp(1.6rem,2.6vw,2.2rem);line-height:1.06;color:#fff;
+  margin:0 0 10px;
+}
+.bw-card__title em{font-style:italic;color:var(--gold-2);}
+.bw-card__desc{
+  font-size:12.5px;line-height:1.75;color:rgba(255,255,255,.82);
+  margin:0 0 18px;max-width:320px;
+}
+.bw-card__cta{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:11px 20px;border-radius:999px;
+  border:1px solid var(--gold-2);color:var(--gold-2);
+  background:rgba(6,15,38,.4);
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  font-weight:600;align-self:flex-start;
+  transition:all .35s ease;
+  backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+}
+.bw-card__cta:hover{
+  background:var(--gold-2);color:var(--navy);border-color:var(--gold-2);
+  gap:13px;
+}
+
+/* =========================================================
+   CATEGORIES (Gold / Diamond / Watches — Coming Soon)
+========================================================= */
+.cats{padding:110px 0;background:var(--bg-soft);}
+.cats-head{
+  text-align:center;max-width:660px;margin:0 auto 58px;
+}
+.cats-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:26px;
+}
+.cat{
+  position:relative;border-radius:18px;overflow:hidden;
+  min-height:480px;display:flex;flex-direction:column;justify-content:flex-end;
+  padding:34px 28px 30px;color:#fff;border:1px solid var(--line);
+  background:#0b1733;isolation:isolate;
+  transition:transform .45s ease,box-shadow .45s ease,border-color .45s ease;
+}
+.cat:hover{
+  transform:translateY(-8px);border-color:var(--gold);
+  box-shadow:0 30px 60px rgba(11,31,75,.35);
+}
+.cat__bg{
+  position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;
+  transition:transform .9s ease,filter .6s ease;
+  filter:grayscale(.25) brightness(.55) contrast(1.05);
+}
+.cat:hover .cat__bg{
+  transform:scale(1.08);filter:grayscale(0) brightness(.6) contrast(1.05);
+}
+.cat__shade{
+  position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(6,15,38,.3) 0%,rgba(6,15,38,.6) 55%,rgba(6,15,38,.95) 100%);
+}
+.cat__pill{
+  position:absolute;top:22px;left:22px;
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 14px;border-radius:999px;
+  background:rgba(6,15,38,.7);border:1px solid var(--gold);
+  color:var(--gold-2);font-size:10.5px;letter-spacing:.24em;
+  text-transform:uppercase;font-weight:600;
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+}
+.cat__lock{
+  position:absolute;top:50%;left:50%;
+  transform:translate(-50%,-50%);
+  width:78px;height:78px;border-radius:50%;
+  border:1px solid rgba(201,164,76,.55);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--gold-2);font-size:26px;
+  background:rgba(6,15,38,.5);
+  backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+  opacity:.9;
+}
+.cat__tag{
+  font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:10px;font-weight:600;
+}
+.cat__title{
+  font-size:clamp(1.8rem,3vw,2.4rem);line-height:1.05;
+  color:#fff;margin-bottom:8px;
+}
+.cat__title em{font-style:italic;color:var(--gold-2);}
+.cat__desc{
+  font-size:12.5px;line-height:1.75;color:rgba(255,255,255,.78);
+  margin:0 0 18px;max-width:280px;
+}
+.cat__btn{
+  display:inline-flex;align-items:center;gap:9px;
+  align-self:flex-start;padding:11px 20px;border-radius:999px;
+  border:1px solid var(--gold);background:rgba(6,15,38,.35);
+  color:var(--gold-2);font-size:11px;letter-spacing:.16em;
+  text-transform:uppercase;font-weight:600;cursor:pointer;opacity:1;
+  transition:all .3s ease;
+}
+.cat__btn:hover{background:var(--gold-2);color:var(--navy);}
 
 /* =========================================================
    OLD GOLD EXCHANGE
 ========================================================= */
-.tnj-exchange{
-  position:relative;padding:90px 0;color:#fff;overflow:hidden;
+.exchange{
+  position:relative;padding:96px 0;color:#fff;overflow:hidden;
   background:linear-gradient(120deg,var(--navy) 0%,var(--navy-3) 100%);
 }
-.tnj-exchange::before{
+.exchange::before{
   content:"";position:absolute;inset:0;opacity:.12;
-  background-image:radial-gradient(circle at 20% 30%,var(--gold) 0,transparent 22%),radial-gradient(circle at 80% 70%,var(--gold) 0,transparent 24%);
+  background-image:
+    radial-gradient(circle at 20% 30%,var(--gold) 0,transparent 22%),
+    radial-gradient(circle at 80% 70%,var(--gold) 0,transparent 24%);
 }
-.tnj-exchange .tnj-wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.4fr auto;gap:40px;align-items:center;}
-.tnj-exchange h2{font-size:clamp(2rem,4vw,3rem);color:#fff;line-height:1.1;}
-.tnj-exchange h2 em{font-style:italic;color:var(--gold-2);}
-.tnj-exchange p{color:rgba(255,255,255,.78);font-size:.92rem;line-height:1.8;max-width:560px;margin:16px 0 0;}
-.tnj-exchange .actions{display:flex;flex-direction:column;gap:12px;}
+.exchange .wrap{
+  position:relative;z-index:2;display:grid;
+  grid-template-columns:1.4fr auto;gap:40px;align-items:center;
+}
+.exchange h2{
+  font-size:clamp(2rem,4vw,3rem);color:#fff;line-height:1.1;
+}
+.exchange h2 em{font-style:italic;color:var(--gold-2);}
+.exchange p{
+  color:rgba(255,255,255,.78);font-size:.92rem;line-height:1.8;
+  max-width:560px;margin:16px 0 0;
+}
+.exchange .actions{display:flex;flex-direction:column;gap:12px;}
 
 /* =========================================================
    REVIEWS
 ========================================================= */
-.tnj-reviews{padding:100px 0;background:#fff;}
-.tnj-reviews .head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;}
-.tnj-reviews .score{
-  display:flex;align-items:center;gap:14px;background:var(--bg-soft);
-  padding:16px 22px;border-radius:var(--radius);border:1px solid var(--line);
+.reviews{padding:110px 0;background:#fff;}
+.reviews .head{
+  display:flex;justify-content:space-between;align-items:flex-end;
+  gap:20px;flex-wrap:wrap;
 }
-.tnj-reviews .score strong{font-family:'Cormorant Garamond',serif;font-size:2.4rem;color:var(--navy);line-height:1;}
-.tnj-reviews .score .stars{color:var(--gold);font-size:14px;letter-spacing:2px;}
-.tnj-reviews .score small{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:4px;}
-.tnj-reviews .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;}
-.tnj-review{
-  background:var(--bg-soft);border-radius:var(--radius);padding:28px 26px;
-  border:1px solid var(--line);position:relative;
+.reviews .score{
+  display:flex;align-items:center;gap:14px;
+  background:var(--bg-soft);padding:16px 22px;
+  border-radius:var(--radius);border:1px solid var(--line);
 }
-.tnj-review .quote{position:absolute;top:18px;right:22px;font-size:34px;color:var(--gold-soft);font-family:Georgia,serif;line-height:1;}
-.tnj-review .stars{color:var(--gold);font-size:12px;letter-spacing:2px;margin-bottom:12px;}
-.tnj-review p{font-size:.88rem;line-height:1.85;color:#2b3448;margin:0 0 16px;}
-.tnj-review .who{display:flex;align-items:center;gap:10px;}
-.tnj-review .who .av{
-  width:36px;height:36px;border-radius:50%;background:var(--navy);color:var(--gold-2);
-  display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;
+.reviews .score strong{
+  font-family:'Cormorant Garamond',serif;font-size:2.4rem;
+  color:var(--navy);line-height:1;
 }
-.tnj-review .who strong{font-size:12px;letter-spacing:.06em;color:var(--navy);display:block;}
-.tnj-review .who small{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);}
+.reviews .score .stars{color:var(--gold);font-size:14px;letter-spacing:2px;}
+.reviews .score small{
+  display:block;font-size:10px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--muted);margin-top:4px;
+}
+.reviews .grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:22px;margin-top:44px;
+}
+.review{
+  background:var(--bg-soft);border-radius:var(--radius);
+  padding:28px 26px;border:1px solid var(--line);position:relative;
+}
+.review .quote{
+  position:absolute;top:18px;right:22px;
+  font-size:34px;color:var(--gold-soft);
+  font-family:Georgia,serif;line-height:1;
+}
+.review .stars{
+  color:var(--gold);font-size:12px;letter-spacing:2px;margin-bottom:12px;
+}
+.review p{
+  font-size:.88rem;line-height:1.85;color:#2b3448;margin:0 0 16px;
+}
+.review .who{display:flex;align-items:center;gap:10px;}
+.review .who .av{
+  width:36px;height:36px;border-radius:50%;
+  background:var(--navy);color:var(--gold-2);
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:600;
+}
+.review .who strong{
+  font-size:12px;letter-spacing:.06em;color:var(--navy);display:block;
+}
+.review .who small{
+  font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+}
 
 /* =========================================================
    VISIT / CONTACT
 ========================================================= */
-.tnj-visit{padding:100px 0;background:var(--bg-soft);}
-.tnj-visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:50px;}
-.tnj-info-card{
-  background:#fff;border-radius:var(--radius);padding:34px;border:1px solid var(--line);
+.visit{padding:110px 0;background:var(--bg-soft);}
+.visit .grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:50px;
+}
+.info-card{
+  background:#fff;border-radius:var(--radius);
+  padding:34px;border:1px solid var(--line);
   box-shadow:0 10px 30px rgba(11,31,75,.06);
 }
-.tnj-info-card .row{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);}
-.tnj-info-card .row:last-child{border-bottom:none;}
-.tnj-info-card .row i{
-  width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--gold-2);
-  display:inline-flex;align-items:center;justify-content:center;font-size:14px;flex:0 0 auto;
+.info-card .row{
+  display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);
 }
-.tnj-info-card .row div strong{
-  display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;
-  color:var(--gold);margin-bottom:3px;font-weight:600;
+.info-card .row:last-child{border-bottom:none;}
+.info-card .row i{
+  width:38px;height:38px;border-radius:50%;
+  background:var(--navy);color:var(--gold-2);
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:14px;flex:0 0 auto;
 }
-.tnj-info-card .row div span{font-size:.9rem;color:#1e2638;line-height:1.55;}
-.tnj-map{
-  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
-  box-shadow:0 10px 30px rgba(11,31,75,.06);min-height:360px;background:#e9e4d8;
+.info-card .row div strong{
+  display:block;font-size:10px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--gold);
+  margin-bottom:3px;font-weight:600;
 }
-.tnj-map iframe{width:100%;height:100%;min-height:360px;border:0;display:block;}
-.tnj-contact-actions{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap;}
+.info-card .row div span{
+  font-size:.9rem;color:#1e2638;line-height:1.55;
+}
+.map{
+  border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);
+  box-shadow:0 10px 30px rgba(11,31,75,.06);
+  min-height:360px;background:#e9e4d8;
+}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;display:block;}
+.contact-actions{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap;}
 
 /* =========================================================
    FLOATING WHATSAPP / CALL
 ========================================================= */
-.tnj-float{
-  position:fixed;right:22px;bottom:22px;z-index:900;display:flex;flex-direction:column;gap:10px;
+.float{
+  position:fixed;right:22px;bottom:22px;z-index:900;
+  display:flex;flex-direction:column;gap:10px;
 }
-.tnj-float a{
-  width:52px;height:52px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
-  font-size:20px;color:#fff;box-shadow:0 10px 26px rgba(0,0,0,.24);transition:transform .25s ease;
+.float a{
+  width:52px;height:52px;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:20px;color:#fff;
+  box-shadow:0 10px 26px rgba(0,0,0,.24);
+  transition:transform .25s ease;
 }
-.tnj-float a:hover{transform:translateY(-3px) scale(1.04);}
-.tnj-float .wa{background:#25D366;}
-.tnj-float .call{background:var(--navy);}
+.float a:hover{transform:translateY(-3px) scale(1.04);}
+.float .wa{background:#25D366;}
+.float .call{background:var(--navy);}
 
 /* =========================================================
    RESPONSIVE
 ========================================================= */
-@media (max-width:1080px){
-  .tnj-nav{display:none;}
-  .tnj-burger{display:inline-flex;}
-  .tnj-header .tnj-wrap{grid-template-columns:auto 1fr auto;}
-  .tnj-head-cta .btn-call span{display:none;}
-  .tnj-head-cta .btn-call{padding:11px 13px;}
+@media (max-width:1200px){
+  .bw-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+@media (max-width:1024px){
+  .bridal-grid{grid-template-columns:1fr 1fr;}
+  .bridal-card--tall{grid-row:span 1;min-height:460px;}
+  .bw-grid{grid-template-columns:repeat(2,1fr);}
+  .cats-grid{grid-template-columns:1fr 1fr;}
+  .cat{min-height:420px;}
 }
 @media (max-width:900px){
-  .tnj-trust .tnj-wrap{grid-template-columns:repeat(2,1fr);gap:26px;}
-  .tnj-about .grid{grid-template-columns:1fr;gap:44px;}
-  .tnj-collections .grid{grid-template-columns:1fr 1fr;}
-  .tnj-exchange .tnj-wrap{grid-template-columns:1fr;gap:26px;}
-  .tnj-reviews .grid{grid-template-columns:1fr;}
-  .tnj-visit .grid{grid-template-columns:1fr;}
-  .tnj-footer .grid{grid-template-columns:1fr 1fr;gap:34px;}
+  .trust-grid{grid-template-columns:repeat(2,1fr);gap:26px;}
+  .about-grid{grid-template-columns:1fr;gap:44px;}
+  .exchange .wrap{grid-template-columns:1fr;gap:26px;}
+  .reviews .grid{grid-template-columns:1fr;}
+  .visit .grid{grid-template-columns:1fr;}
 }
 @media (max-width:640px){
-  .tnj-hero{height:92svh;min-height:540px;}
-  .tnj-hero__content{padding:110px 20px 80px;}
-  .tnj-hero__title{font-size:clamp(2rem,9vw,2.9rem);}
-  .tnj-hero__sub{font-size:.8rem;letter-spacing:.04em;max-width:340px;}
-  .tnj-hero__actions{flex-direction:column;width:100%;max-width:300px;}
-  .tnj-btn{width:100%;}
-  .tnj-hero__scroll{display:none;}
-  .tnj-hero__mute{right:16px;bottom:16px;width:38px;height:38px;}
-  .tnj-collections .grid{grid-template-columns:1fr;}
-  .tnj-about{padding:70px 0;}
-  .tnj-collections,.tnj-reviews,.tnj-visit{padding:70px 0;}
-  .tnj-footer .grid{grid-template-columns:1fr;}
-  .tnj-float{right:14px;bottom:14px;}
-  .tnj-float a{width:46px;height:46px;font-size:18px;}
-}
-
-@media (prefers-reduced-motion:reduce){
-  .tnj-hero__eyebrow,.tnj-hero__title,.tnj-hero__rule,
-  .tnj-hero__sub,.tnj-hero__actions,.tnj-hero__scroll{animation:none;opacity:1;transform:none;}
-  .tnj-hero__scroll span{animation:none;}
-  html{scroll-behavior:auto;}
+  .hero{height:92svh;min-height:560px;}
+  .hero__title{font-size:clamp(2rem,9vw,3rem);}
+  .hero__sub{font-size:.8rem;max-width:340px;}
+  .hero__actions{flex-direction:column;width:100%;max-width:300px;}
+  .hero__scroll{display:none;}
+  .about,.bridal,.bridal-wedding,.cats,.exchange,.reviews,.visit{padding:70px 0;}
+  .bridal-grid{grid-template-columns:1fr;}
+  .bw-grid{grid-template-columns:1fr;gap:18px;}
+  .bw-card{min-height:400px;padding:28px 22px 24px;}
+  .cats-grid{grid-template-columns:1fr;}
+  .cat{min-height:380px;padding:28px 22px 26px;}
+  .float{right:14px;bottom:14px;}
+  .float a{width:46px;height:46px;font-size:18px;}
 }
 </style>
 </head>
 <body>
 
 <!-- =========================================================
-     HEADER (navbar.js inject karta hai)
+     TOP STRIP
 ========================================================= -->
-<div id="tnjHeader"></div>
+<div class="topbar">
+  <div class="wrap">
+    <div>
+      <i class="fa-solid fa-star"></i>
+      <span class="stars">★★★★★</span>
+      <strong style="color:#fff;">5.0</strong> &nbsp;·&nbsp; 134 Google Reviews
+      <span>&nbsp;·&nbsp; Jewelry Store in Chakwal</span>
+    </div>
+    <div>
+      <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i>0313 1701029</a>
+      &nbsp;&nbsp;·&nbsp;&nbsp;
+      <span><i class="fa-solid fa-clock"></i>Open · Closes 6:30 pm</span>
+    </div>
+  </div>
+</div>
 
 <!-- =========================================================
-     HERO
+     HERO — VIDEO BACKGROUND
 ========================================================= -->
-<section class="tnj-hero" id="top" aria-label="Tahir Nadeem Jewellers hero">
-
-  <!-- Video — no poster, black until ready -->
-  <video class="tnj-hero__video"
-         id="tnjHeroVideo"
-         autoplay
-         muted
-         loop
-         playsinline
-         preload="auto"
-         aria-hidden="true"
-         tabindex="-1">
+<section class="hero" id="top">
+  <video class="hero__video"
+         id="heroVideo"
+         autoplay muted loop playsinline preload="auto"
+         aria-hidden="true" tabindex="-1">
     <source src="https://certain-palevioletred-finch-70.hostingersite.com/wp-content/uploads/2026/12/compressed_edited-video.mp4" type="video/mp4">
   </video>
 
-  <!-- Overlay -->
-  <div class="tnj-hero__overlay"></div>
+  <div class="hero__overlay"></div>
 
-  <!-- Content -->
-  <div class="tnj-hero__content">
-    <p class="tnj-hero__eyebrow">Chakwal · Sarafa Bazar · Since Generations</p>
-    <h1 class="tnj-hero__title">Purity in Every<br><em>Gram</em> of Gold</h1>
-    <div class="tnj-hero__rule"></div>
-    <p class="tnj-hero__sub">
-      Tahir Nadeem Jewellers brings you a curated selection of 21K &amp; 22K gold,
-      diamond jewellery, bridal sets and bespoke designs — backed by honest pricing
-      and a name Chakwal has trusted for years.
+  <div class="hero__content">
+    <p class="hero__eyebrow">Tahir Nadeem Jewellers · Chakwal</p>
+    <h1 class="hero__title">Purity in Every<br><em>Gram</em> of Gold</h1>
+    <div class="hero__rule"></div>
+    <p class="hero__sub">
+      21K &amp; 22K gold, certified diamonds, bridal sets and bespoke designs —
+      backed by honest pricing and a name Chakwal has trusted for years.
     </p>
-    <div class="tnj-hero__actions">
-      <a href="#collections" class="tnj-btn tnj-btn--gold">Explore Collections</a>
-      <a href="https://wa.me/923131701029" target="_blank" rel="noopener" class="tnj-btn tnj-btn--ghost">
+    <div class="hero__actions">
+      <a href="#bridal" class="btn btn--gold">Explore Bridal Collection</a>
+      <a href="https://wa.me/923131701029" target="_blank" rel="noopener" class="btn btn--ghost">
         <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
       </a>
     </div>
   </div>
 
-  <!-- Scroll hint -->
-  <a href="#collections" class="tnj-hero__scroll" aria-label="Scroll to collections">
+  <a href="#bridal" class="hero__scroll" aria-label="Scroll down">
     Scroll <span></span>
   </a>
-
-  <!-- Mute toggle -->
-  <button type="button" class="tnj-hero__mute" id="tnjHeroMute" aria-label="Toggle sound" title="Sound on/off">
-    <i class="fa-solid fa-volume-xmark" aria-hidden="true"></i>
-  </button>
-
 </section>
 
 <!-- =========================================================
      TRUST STRIP
 ========================================================= -->
-<section class="tnj-trust" aria-label="Why choose us">
-  <div class="tnj-wrap">
-    <div class="item">
-      <i class="fa-solid fa-certificate"></i>
-      <h4>Purity Certified</h4>
-      <p>21K &amp; 22K Hallmarked Gold</p>
-    </div>
-    <div class="item">
-      <i class="fa-solid fa-gem"></i>
-      <h4>Diamond Jewellery</h4>
-      <p>Certified Diamonds &amp; Stones</p>
-    </div>
-    <div class="item">
-      <i class="fa-solid fa-rotate"></i>
-      <h4>Old Gold Exchange</h4>
-      <p>Best Price, Instant Value</p>
-    </div>
-    <div class="item">
-      <i class="fa-solid fa-hands-holding-circle"></i>
-      <h4>Bespoke Designs</h4>
-      <p>Custom Made for You</p>
+<section class="trust" aria-label="Why choose us">
+  <div class="wrap">
+    <div class="trust-grid">
+      <div class="trust-item">
+        <i class="fa-solid fa-certificate"></i>
+        <h4>Purity Certified</h4>
+        <p>21K &amp; 22K Hallmarked Gold</p>
+      </div>
+      <div class="trust-item">
+        <i class="fa-solid fa-gem"></i>
+        <h4>Diamond Jewellery</h4>
+        <p>Certified Diamonds &amp; Stones</p>
+      </div>
+      <div class="trust-item">
+        <i class="fa-solid fa-rotate"></i>
+        <h4>Old Gold Exchange</h4>
+        <p>Best Price, Instant Value</p>
+      </div>
+      <div class="trust-item">
+        <i class="fa-solid fa-hands-holding-circle"></i>
+        <h4>Bespoke Designs</h4>
+        <p>Custom Made for You</p>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- =========================================================
-     ABOUT
+     ABOUT / HERITAGE
 ========================================================= -->
-<section class="tnj-about" id="about">
-  <div class="tnj-wrap">
-    <div class="grid">
-      <div class="tnj-about__media">
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-media">
         <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80"
              alt="Gold jewellery craftsmanship at Tahir Nadeem Jewellers" loading="lazy">
         <div class="badge">
@@ -585,7 +823,7 @@ button{font-family:inherit;}
         </div>
       </div>
 
-      <div class="tnj-about__body">
+      <div class="about-body">
         <p class="eyebrow">Our Heritage</p>
         <h2 class="section-title">A Name Chakwal<br><em>Trusts</em> for Gold</h2>
         <div class="rule"></div>
@@ -595,24 +833,22 @@ button{font-family:inherit;}
           custom designs and everyday luxury.
         </p>
         <p>
-          We present a stunning collection of 21K &amp; 22K gold necklaces, rings, bangles and
-          bridal sets. We also deal in diamond jewellery, and we buy your old gold at the best
-          price and exchange it for brand-new gold jewellery.
+          We present a stunning collection of 21K &amp; 22K gold necklaces, rings, bangles
+          and bridal sets. We also deal in diamond jewellery, and we buy your old gold at
+          the best price and exchange it for brand-new gold jewellery.
         </p>
         <p>
           We pride ourselves on purity, competitive pricing, and a personalised shopping
           experience — so you can find a piece as unique as you are.
         </p>
-
-        <div class="tnj-about__stats">
+        <div class="about-stats">
           <div class="stat"><strong>21K–22K</strong><span>Certified Gold Purity</span></div>
           <div class="stat"><strong>134+</strong><span>5-Star Reviews</span></div>
           <div class="stat"><strong>100%</strong><span>Exchange Guarantee</span></div>
         </div>
-
         <div style="margin-top:30px;display:flex;gap:12px;flex-wrap:wrap;">
-          <a href="#visit" class="tnj-btn tnj-btn--navy">Visit Our Store</a>
-          <a href="tel:+923131701029" class="tnj-btn tnj-btn--navy" style="background:transparent;color:var(--navy);border-color:var(--navy);">
+          <a href="#visit" class="btn btn--navy">Visit Our Store</a>
+          <a href="tel:+923131701029" class="btn btn--navy" style="background:transparent;color:var(--navy);border-color:var(--navy);">
             <i class="fa-solid fa-phone"></i> Call Now
           </a>
         </div>
@@ -622,68 +858,269 @@ button{font-family:inherit;}
 </section>
 
 <!-- =========================================================
-     COLLECTIONS
+     BRIDAL WEDDING COLLECTION (Premium)
 ========================================================= -->
-<section class="tnj-collections" id="collections">
-  <div class="tnj-wrap center">
-    <p class="eyebrow">Our Collections</p>
-    <h2 class="section-title">Crafted for Every <em>Occasion</em></h2>
-    <div class="rule"></div>
-    <p class="section-sub">From bridal sets to everyday elegance — explore our signature collections, each piece handpicked for purity and design.</p>
+<section class="bridal" id="bridal">
+  <div class="wrap">
+    <div class="bridal-head">
+      <p class="eyebrow">Signature Collection</p>
+      <h2>Bridal <em>&amp; Wedding</em> Collection</h2>
+      <div class="rule"></div>
+      <p>
+        Heirloom craftsmanship for your once-in-a-lifetime moment. Each bridal set is
+        handcrafted in 21K &amp; 22K gold — designed to be worn, cherished and passed on.
+      </p>
+    </div>
 
-    <div class="grid">
-      <article class="tnj-card">
-        <img class="tnj-card__img" src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=700&q=80" alt="Bridal Gold Sets" loading="lazy">
-        <div class="tnj-card__body">
-          <h3>Bridal Sets</h3>
-          <p>22K Gold · Heirloom Craft</p>
-          <a class="link" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Bridal%20Sets" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
+    <div class="bridal-grid">
+
+      <!-- TALL FEATURED -->
+      <article class="bridal-card bridal-card--tall">
+        <div class="bridal-card__bg" style="background-image:url('https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=1000&q=80');"></div>
+        <div class="bridal-card__shade"></div>
+        <span class="bridal-card__badge"><i class="fa-solid fa-crown"></i> Signature</span>
+        <div class="bridal-card__tag">The Bridal Set</div>
+        <h3 class="bridal-card__title">Complete <em>Bridal Sets</em></h3>
+        <p class="bridal-card__desc">
+          Necklace, earrings, bangles, tikka &amp; rings — coordinated in a single
+          heirloom-worthy ensemble. Made to order in 22K gold.
+        </p>
+        <a class="bridal-card__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Bridal%20Sets" target="_blank" rel="noopener">
+          Enquire on WhatsApp <i class="fa-solid fa-arrow-right"></i>
+        </a>
       </article>
 
-      <article class="tnj-card">
-        <img class="tnj-card__img" src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=700&q=80" alt="Gold Bangles" loading="lazy">
-        <div class="tnj-card__body">
-          <h3>Bangles &amp; Kada</h3>
-          <p>21K &amp; 22K Gold</p>
-          <a class="link" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Bangles" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
+      <!-- CARD 2 -->
+      <article class="bridal-card">
+        <div class="bridal-card__bg" style="background-image:url('https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=80');"></div>
+        <div class="bridal-card__shade"></div>
+        <span class="bridal-card__badge"><i class="fa-solid fa-ring"></i> Bridal Gold</span>
+        <div class="bridal-card__tag">22K Gold</div>
+        <h3 class="bridal-card__title">Bangles &amp; <em>Kada</em></h3>
+        <p class="bridal-card__desc">
+          Classic bridal bangles and statement kadas — intricately crafted, purity certified.
+        </p>
+        <a class="bridal-card__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Bridal%20Bangles" target="_blank" rel="noopener">
+          Enquire <i class="fa-solid fa-arrow-right"></i>
+        </a>
       </article>
 
-      <article class="tnj-card">
-        <img class="tnj-card__img" src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80" alt="Diamond Rings" loading="lazy">
-        <div class="tnj-card__body">
-          <h3>Diamond Rings</h3>
-          <p>Certified Diamonds</p>
-          <a class="link" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Diamond%20Rings" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
+      <!-- CARD 3 -->
+      <article class="bridal-card">
+        <div class="bridal-card__bg" style="background-image:url('https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=80');"></div>
+        <div class="bridal-card__shade"></div>
+        <span class="bridal-card__badge"><i class="fa-solid fa-star"></i> Bridal Diamond</span>
+        <div class="bridal-card__tag">Certified Diamonds</div>
+        <h3 class="bridal-card__title">Diamond <em>Bridal</em></h3>
+        <p class="bridal-card__desc">
+          Solitaire rings, diamond sets and statement pieces for a timeless bridal look.
+        </p>
+        <a class="bridal-card__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Bridal%20Diamond" target="_blank" rel="noopener">
+          Enquire <i class="fa-solid fa-arrow-right"></i>
+        </a>
       </article>
 
-      <article class="tnj-card">
-        <img class="tnj-card__img" src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80" alt="Gold Necklaces" loading="lazy">
-        <div class="tnj-card__body">
-          <h3>Necklaces</h3>
-          <p>Statement Gold Pieces</p>
-          <a class="link" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Necklaces" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
+      <!-- CARD 4 -->
+      <article class="bridal-card">
+        <div class="bridal-card__bg" style="background-image:url('https://images.unsplash.com/photo-1603974372039-adc49044b6d4?auto=format&fit=crop&w=900&q=80');"></div>
+        <div class="bridal-card__shade"></div>
+        <span class="bridal-card__badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Made to Order</span>
+        <div class="bridal-card__tag">Bespoke Design</div>
+        <h3 class="bridal-card__title">Custom <em>Bridal</em></h3>
+        <p class="bridal-card__desc">
+          Design your own bridal set with our craftsmen — sketches to final polish.
+        </p>
+        <a class="bridal-card__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%20want%20a%20custom%20bridal%20set" target="_blank" rel="noopener">
+          Enquire <i class="fa-solid fa-arrow-right"></i>
+        </a>
       </article>
 
-      <article class="tnj-card">
-        <img class="tnj-card__img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtODZGiv_S31tcodOLDNzydw2rAWwCg8ahMHdO3pREKA&s" alt="Custom Design" loading="lazy">
-        <div class="tnj-card__body">
-          <h3>Custom Designs</h3>
-          <p>Made to Order</p>
-          <a class="link" href="https://wa.me/923131701029?text=Hi%2C%20I%20want%20a%20custom%20design" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
+      <!-- CARD 5 -->
+      <article class="bridal-card">
+        <div class="bridal-card__bg" style="background-image:url('https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=900&q=80');"></div>
+        <div class="bridal-card__shade"></div>
+        <span class="bridal-card__badge"><i class="fa-solid fa-heart"></i> Wedding Gifting</span>
+        <div class="bridal-card__tag">For the Couple</div>
+        <h3 class="bridal-card__title">Wedding <em>Gifts</em></h3>
+        <p class="bridal-card__desc">
+          Elegant gold &amp; diamond pieces — a lasting gift for the bride, groom or family.
+        </p>
+        <a class="bridal-card__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20looking%20for%20a%20wedding%20gift" target="_blank" rel="noopener">
+          Enquire <i class="fa-solid fa-arrow-right"></i>
+        </a>
       </article>
 
-      <article class="tnj-card">
-        <img class="tnj-card__img" src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=700&q=80" alt="Everyday Luxury" loading="lazy">
-        <div class="tnj-card__body">
-          <h3>Everyday Luxury</h3>
-          <p>Lightweight &amp; Elegant</p>
-          <a class="link" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Everyday%20Luxury" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     BRIDAL WEDDING COLLECTION — NEW SECTION
+========================================================= -->
+<section class="bridal-wedding" id="bridal-wedding">
+  <div class="wrap">
+    <div class="bw-head">
+      <p class="eyebrow">Bridal &amp; Wedding</p>
+      <h2>Bridal <em>Wedding</em> Collection</h2>
+      <div class="rule"></div>
+      <p class="bw-sub">
+        Discover the epitome of elegance with our exquisite bridal sets collection.
+        Explore signature designs crafted for unforgettable celebrations.
+      </p>
+    </div>
+
+    <div class="bw-grid">
+      <article class="bw-card">
+        <div class="bw-card__bg" style="background-image:url('https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=900&q=85');"></div>
+        <div class="bw-card__shade"></div>
+        <span class="bw-card__badge"><i class="fa-solid fa-crown"></i> Signature</span>
+        <div class="bw-card__tag">Made for You</div>
+        <h3 class="bw-card__title">Bespoke <em>Elegance</em></h3>
+        <p class="bw-card__desc">Distinctive bridal jewellery with a personal touch, designed around your style.</p>
+        <a class="bw-card__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Bespoke%20Elegance" target="_blank" rel="noopener">Enquire on WhatsApp <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="bw-card">
+        <div class="bw-card__bg" style="background-image:url('https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=85');"></div>
+        <div class="bw-card__shade"></div>
+        <span class="bw-card__badge"><i class="fa-solid fa-gem"></i> Heritage</span>
+        <div class="bw-card__tag">Traditional Craft</div>
+        <h3 class="bw-card__title">Rang-e-<em>Jamal</em></h3>
+        <p class="bw-card__desc">Classic gold artistry and graceful details for your most cherished occasions.</p>
+        <a class="bw-card__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Rang-e-Jamal" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="bw-card">
+        <div class="bw-card__bg" style="background-image:url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=85');"></div>
+        <div class="bw-card__shade"></div>
+        <span class="bw-card__badge"><i class="fa-solid fa-crown"></i> Royal Edit</span>
+        <div class="bw-card__tag">Wedding Collection</div>
+        <h3 class="bw-card__title">Royal <em>Wedding</em></h3>
+        <p class="bw-card__desc">Statement bridal pieces inspired by timeless elegance and regal celebrations.</p>
+        <a class="bw-card__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Royal%20Wedding" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="bw-card">
+        <div class="bw-card__bg" style="background-image:url('https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=85');"></div>
+        <div class="bw-card__shade"></div>
+        <span class="bw-card__badge"><i class="fa-solid fa-heart"></i> Bridal Favourites</span>
+        <div class="bw-card__tag">Elegant Designs</div>
+        <h3 class="bw-card__title">Rukh-e-<em>Jana</em></h3>
+        <p class="bw-card__desc">Beautifully balanced jewellery designs for a memorable bridal look.</p>
+        <a class="bw-card__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Rukh-e-Jana" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="bw-card">
+        <div class="bw-card__bg" style="background-image:url('https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=900&q=85');"></div>
+        <div class="bw-card__shade"></div>
+        <span class="bw-card__badge"><i class="fa-solid fa-star"></i> Signature Gold</span>
+        <div class="bw-card__tag">Inspired by Light</div>
+        <h3 class="bw-card__title">Aks-e-<em>Noor</em></h3>
+        <p class="bw-card__desc">Refined gold pieces with delicate detailing and a luminous finish.</p>
+        <a class="bw-card__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Aks-e-Noor" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="bw-card">
+        <div class="bw-card__bg" style="background-image:url('https://images.unsplash.com/photo-1603974372039-adc49044b6d4?auto=format&fit=crop&w=900&q=85');"></div>
+        <div class="bw-card__shade"></div>
+        <span class="bw-card__badge"><i class="fa-solid fa-ring"></i> 21K &amp; 22K</span>
+        <div class="bw-card__tag">Heirloom Craft</div>
+        <h3 class="bw-card__title"><em>Bridal</em> Sets</h3>
+        <p class="bw-card__desc">Coordinated necklaces, earrings, tikka and bangles for your wedding day.</p>
+        <a class="bw-card__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Bridal%20Sets" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="bw-card">
+        <div class="bw-card__bg" style="background-image:url('https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=85');"></div>
+        <div class="bw-card__shade"></div>
+        <span class="bw-card__badge"><i class="fa-solid fa-spa"></i> Floral Details</span>
+        <div class="bw-card__tag">Artisan Design</div>
+        <h3 class="bw-card__title">Naqsh-e-<em>Gul</em></h3>
+        <p class="bw-card__desc">Nature-inspired motifs and intricate craftsmanship in elegant jewellery.</p>
+        <a class="bw-card__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Naqsh-e-Gul" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="bw-card">
+        <div class="bw-card__bg" style="background-image:url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=85');"></div>
+        <div class="bw-card__shade"></div>
+        <span class="bw-card__badge"><i class="fa-solid fa-gem"></i> Exclusive</span>
+        <div class="bw-card__tag">Special Collection</div>
+        <h3 class="bw-card__title"><em>Dewan</em></h3>
+        <p class="bw-card__desc">A distinctive collection of occasion jewellery for moments worth celebrating.</p>
+        <a class="bw-card__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Dewan" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CATEGORIES — Coming Soon
+========================================================= -->
+<section class="cats" id="collections">
+  <div class="wrap">
+    <div class="cats-head center">
+      <p class="eyebrow">Explore Our Collections</p>
+      <h2 class="section-title">Discover Your <em>Signature Style</em></h2>
+      <div class="rule"></div>
+      <p class="section-sub">
+        Explore thoughtfully selected gold and diamond jewellery, from bridal heirlooms
+        to elegant everyday pieces. Contact us for availability and custom enquiries.
+      </p>
+    </div>
+
+    <div class="cats-grid">
+      <article class="cat">
+        <div class="cat__bg" style="background-image:url('https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=900&q=85');"></div>
+        <div class="cat__shade"></div>
+        <div class="cat__tag">21K &amp; 22K Gold</div>
+        <h3 class="cat__title">Bridal <em>Sets</em></h3>
+        <p class="cat__desc">Wedding jewellery and heirloom-worthy designs for your special day.</p>
+        <a class="cat__btn" href="#bridal-wedding">Explore Bridal <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="cat">
+        <div class="cat__bg" style="background-image:url('https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=85');"></div>
+        <div class="cat__shade"></div>
+        <div class="cat__tag">21K &amp; 22K Gold</div>
+        <h3 class="cat__title">Bangles <em>&amp; Kada</em></h3>
+        <p class="cat__desc">Traditional bangles and statement kadas for festive and everyday wear.</p>
+        <a class="cat__btn" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Bangles%20and%20Kada" target="_blank" rel="noopener">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="cat">
+        <div class="cat__bg" style="background-image:url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=85');"></div>
+        <div class="cat__shade"></div>
+        <div class="cat__tag">Gold Jewellery</div>
+        <h3 class="cat__title">Gold <em>Necklaces</em></h3>
+        <p class="cat__desc">Elegant statement necklaces with classic and contemporary styling.</p>
+        <a class="cat__btn" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Gold%20Necklaces" target="_blank" rel="noopener">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="cat">
+        <div class="cat__bg" style="background-image:url('https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=85');"></div>
+        <div class="cat__shade"></div>
+        <div class="cat__tag">Certified Diamonds</div>
+        <h3 class="cat__title">Diamond <em>Jewellery</em></h3>
+        <p class="cat__desc">Diamond rings and refined pieces for meaningful occasions.</p>
+        <a class="cat__btn" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Diamond%20Jewellery" target="_blank" rel="noopener">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="cat">
+        <div class="cat__bg" style="background-image:url('https://images.unsplash.com/photo-1603974372039-adc49044b6d4?auto=format&fit=crop&w=900&q=85');"></div>
+        <div class="cat__shade"></div>
+        <div class="cat__tag">Made to Order</div>
+        <h3 class="cat__title">Custom <em>Designs</em></h3>
+        <p class="cat__desc">Share your idea and discuss a personalised jewellery design with us.</p>
+        <a class="cat__btn" href="https://wa.me/923131701029?text=Hi%2C%20I%20would%20like%20a%20custom%20jewellery%20design" target="_blank" rel="noopener">Start a Design <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+
+      <article class="cat">
+        <div class="cat__bg" style="background-image:url('https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=900&q=85');"></div>
+        <div class="cat__shade"></div>
+        <div class="cat__tag">Lightweight &amp; Elegant</div>
+        <h3 class="cat__title">Everyday <em>Luxury</em></h3>
+        <p class="cat__desc">Graceful jewellery pieces selected for effortless daily elegance.</p>
+        <a class="cat__btn" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Everyday%20Luxury" target="_blank" rel="noopener">Enquire Now <i class="fa-solid fa-arrow-right"></i></a>
       </article>
     </div>
   </div>
@@ -692,8 +1129,8 @@ button{font-family:inherit;}
 <!-- =========================================================
      OLD GOLD EXCHANGE
 ========================================================= -->
-<section class="tnj-exchange" id="exchange">
-  <div class="tnj-wrap">
+<section class="exchange" id="exchange">
+  <div class="wrap">
     <div>
       <p class="eyebrow" style="color:var(--gold-2);">Old Gold Exchange</p>
       <h2>Turn Your Old Gold Into <em>New Brilliance</em></h2>
@@ -704,8 +1141,8 @@ button{font-family:inherit;}
       </p>
     </div>
     <div class="actions">
-      <a href="tel:+923131701029" class="tnj-btn tnj-btn--gold"><i class="fa-solid fa-phone"></i> Call for Rate</a>
-      <a href="https://wa.me/923131701029?text=Hi%2C%20I%20want%20to%20exchange%20old%20gold" target="_blank" rel="noopener" class="tnj-btn tnj-btn--ghost"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+      <a href="tel:+923131701029" class="btn btn--gold"><i class="fa-solid fa-phone"></i> Call for Rate</a>
+      <a href="https://wa.me/923131701029?text=Hi%2C%20I%20want%20to%20exchange%20old%20gold" target="_blank" rel="noopener" class="btn btn--ghost"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
     </div>
   </div>
 </section>
@@ -713,8 +1150,8 @@ button{font-family:inherit;}
 <!-- =========================================================
      REVIEWS
 ========================================================= -->
-<section class="tnj-reviews" id="reviews">
-  <div class="tnj-wrap">
+<section class="reviews" id="reviews">
+  <div class="wrap">
     <div class="head">
       <div>
         <p class="eyebrow">Customer Love</p>
@@ -731,19 +1168,19 @@ button{font-family:inherit;}
     </div>
 
     <div class="grid">
-      <article class="tnj-review">
+      <article class="review">
         <span class="quote">”</span>
         <div class="stars">★★★★★</div>
         <p>Best gold jewellery shop in Chakwal. Purity is 100% and the staff is very polite. Bought a bridal set for my sister — she loved it.</p>
         <div class="who"><span class="av">A</span><div><strong>Ahmed R.</strong><small>Google Review</small></div></div>
       </article>
-      <article class="tnj-review">
+      <article class="review">
         <span class="quote">”</span>
         <div class="stars">★★★★★</div>
         <p>Exchanged my old gold here and got a very fair price. No cheating, transparent weighing. Highly recommended for Chakwal.</p>
         <div class="who"><span class="av">S</span><div><strong>Sana M.</strong><small>Google Review</small></div></div>
       </article>
-      <article class="tnj-review">
+      <article class="review">
         <span class="quote">”</span>
         <div class="stars">★★★★★</div>
         <p>Beautiful designs and reasonable making charges. Got a custom ring made — the finish is excellent. Will visit again.</p>
@@ -756,17 +1193,17 @@ button{font-family:inherit;}
 <!-- =========================================================
      VISIT / CONTACT
 ========================================================= -->
-<section class="tnj-visit" id="visit">
-  <div class="tnj-wrap center">
+<section class="visit" id="visit">
+  <div class="wrap center">
     <p class="eyebrow">Visit Us</p>
     <h2 class="section-title">Find Us in <em>Chakwal</em></h2>
     <div class="rule"></div>
     <p class="section-sub">Walk into our store in Sarafa Bazar, Chakwal — or reach out on call/WhatsApp and we'll be happy to help.</p>
   </div>
 
-  <div class="tnj-wrap">
+  <div class="wrap">
     <div class="grid">
-      <div class="tnj-info-card">
+      <div class="info-card">
         <div class="row">
           <i class="fa-solid fa-location-dot"></i>
           <div><strong>Address</strong><span>Chaper Bazar Rd, Chakwal, Punjab, Pakistan</span></div>
@@ -788,13 +1225,13 @@ button{font-family:inherit;}
           <div><strong>Instagram</strong><span>Products &amp; Services on Instagram</span></div>
         </div>
 
-        <div class="tnj-contact-actions">
-          <a href="tel:+923131701029" class="tnj-btn tnj-btn--navy"><i class="fa-solid fa-phone"></i> Call Now</a>
-          <a href="https://wa.me/923131701029" target="_blank" rel="noopener" class="tnj-btn tnj-btn--navy" style="background:#25D366;border-color:#25D366;"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <div class="contact-actions">
+          <a href="tel:+923131701029" class="btn btn--navy"><i class="fa-solid fa-phone"></i> Call Now</a>
+          <a href="https://wa.me/923131701029" target="_blank" rel="noopener" class="btn btn--navy" style="background:#25D366;border-color:#25D366;"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
         </div>
       </div>
 
-      <div class="tnj-map">
+      <div class="map">
         <iframe
           title="Tahir Nadeem Jewellers Location"
           loading="lazy"
@@ -807,125 +1244,70 @@ button{font-family:inherit;}
 </section>
 
 <!-- =========================================================
-     FOOTER (footer.js inject karta hai)
-========================================================= -->
-
-
-<!-- =========================================================
      FLOATING WHATSAPP / CALL
 ========================================================= -->
-<div class="tnj-float">
+<div class="float">
   <a class="wa" href="https://wa.me/923131701029" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
   <a class="call" href="tel:+923131701029" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
 </div>
-
-<!-- =========================================================
-     SCRIPTS
-========================================================= -->
-
 
 <script>
 (function(){
   "use strict";
 
-  /* ---------- Hero video ---------- */
-  var video   = document.getElementById('tnjHeroVideo');
-  var muteBtn = document.getElementById('tnjHeroMute');
-  if (video && muteBtn){
-    var icon    = muteBtn.querySelector('i');
-    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var hero    = video.closest('.tnj-hero');
+  var video = document.getElementById('heroVideo');
+  if (!video) return;
 
-    function paint(){
-      if (!icon) return;
-      icon.className = video.muted
-        ? 'fa-solid fa-volume-xmark'
-        : 'fa-solid fa-volume-high';
-      muteBtn.setAttribute('aria-pressed', String(!video.muted));
-    }
+  var hero = video.closest('.hero');
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    function tryPlay(){
-      var p = video.play();
-      if (p && typeof p.catch === 'function') p.catch(function(){});
-    }
+  function tryPlay(){
+    var p = video.play();
+    if (p && typeof p.catch === 'function') p.catch(function(){});
+  }
+  function reveal(){
+    video.classList.add('is-ready');
+  }
 
-    function reveal(){
-      video.classList.add('is-ready');
-    }
+  if (reduced){
+    video.pause();
+    video.removeAttribute('autoplay');
+    return;
+  }
 
-    if (reduced){
-      video.pause();
-      video.removeAttribute('autoplay');
-      paint();
-    } else {
-      muteBtn.addEventListener('click', function(){
-        video.muted = !video.muted;
-        if (!video.muted) tryPlay();
-        paint();
-      });
+  tryPlay();
 
-      paint();
+  if (video.readyState >= 2){
+    reveal();
+  } else {
+    video.addEventListener('loadeddata', reveal, { once: true });
+  }
+
+  video.addEventListener('canplay', function(){
+    tryPlay();
+    reveal();
+  }, { once: true });
+
+  ['click','touchstart','keydown'].forEach(function(ev){
+    window.addEventListener(ev, function once(){
       tryPlay();
+      window.removeEventListener(ev, once);
+    }, { once: true, passive: true });
+  });
 
-      if (video.readyState >= 2){
-        reveal();
-      } else {
-        video.addEventListener('loadeddata', reveal, { once: true });
-      }
-
-      video.addEventListener('canplay', function(){
-        tryPlay();
-        reveal();
-      }, { once: true });
-
-      ['click','touchstart','keydown'].forEach(function(ev){
-        window.addEventListener(ev, function once(){
-          tryPlay();
-          window.removeEventListener(ev, once);
-        }, { once: true, passive: true });
-      });
-
-      if ('IntersectionObserver' in window && hero){
-        new IntersectionObserver(function(entries){
-          entries.forEach(function(e){
-            if (e.isIntersecting) tryPlay(); else video.pause();
-          });
-        }, { threshold: 0.05 }).observe(hero);
-      }
-
-      video.addEventListener('error', function(){
-        video.style.display = 'none';
-      }, { once: true });
-    }
-  }
-
-  /* ---------- Reveal-on-scroll ---------- */
-  if ('IntersectionObserver' in window){
-    var revealEls = document.querySelectorAll('.tnj-card, .tnj-review, .tnj-info-card, .tnj-about__media, .tnj-about__body');
-    revealEls.forEach(function(el){
-      el.style.opacity = '0';
-      el.style.transform = 'translateY(24px)';
-      el.style.transition = 'opacity .7s ease, transform .7s cubic-bezier(.22,.61,.36,1)';
-    });
-    var io = new IntersectionObserver(function(entries){
+  if ('IntersectionObserver' in window && hero){
+    new IntersectionObserver(function(entries){
       entries.forEach(function(e){
-        if (e.isIntersecting){
-          e.target.style.opacity = '1';
-          e.target.style.transform = 'none';
-          io.unobserve(e.target);
-        }
+        if (e.isIntersecting) tryPlay(); else video.pause();
       });
-    }, { threshold: 0.12 });
-    revealEls.forEach(function(el){ io.observe(el); });
+    }, { threshold: 0.05 }).observe(hero);
   }
+
+  video.addEventListener('error', function(){
+    video.style.display = 'none';
+  }, { once: true });
 
 })();
 </script>
-
-
-<div id="tnjFooter"></div>
-
-<script src="navbar.js" defer></script>
-<script src="footer.js" defer></script>
 </body>
 </html>
