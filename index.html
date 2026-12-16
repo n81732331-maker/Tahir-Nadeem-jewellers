@@ -699,25 +699,25 @@ img{max-width:100%;display:block;}
   <div class="hero__videos" id="heroVideos">
     <video class="hero__video is-active"
            id="heroVideo1"
-           muted loop playsinline preload="auto"
+           muted playsinline preload="auto"
            aria-hidden="true" tabindex="-1">
       <source src="https://ambassadorexecutive.online/wp-content/uploads/2026/12/compressed_part1.mp4" type="video/mp4">
     </video>
     <video class="hero__video"
            id="heroVideo2"
-           muted loop playsinline preload="auto"
+           muted playsinline preload="auto"
            aria-hidden="true" tabindex="-1">
       <source src="https://ambassadorexecutive.online/wp-content/uploads/2026/12/compressed_part2.mp4" type="video/mp4">
     </video>
     <video class="hero__video"
            id="heroVideo3"
-           muted loop playsinline preload="auto"
+           muted playsinline preload="auto"
            aria-hidden="true" tabindex="-1">
       <source src="https://ambassadorexecutive.online/wp-content/uploads/2026/12/compressed_part3.mp4" type="video/mp4">
     </video>
     <video class="hero__video"
            id="heroVideo4"
-           muted loop playsinline preload="auto"
+           muted playsinline preload="auto"
            aria-hidden="true" tabindex="-1">
       <source src="https://ambassadorexecutive.online/wp-content/uploads/2026/12/compressed_part4.mp4" type="video/mp4">
     </video>
@@ -1223,91 +1223,99 @@ img{max-width:100%;display:block;}
 (function(){
   "use strict";
 
-  /* ---------- Hero: Multi-video back-to-back ---------- */
+  /* ---------- Hero: Multi-video back-to-back (FIXED) ---------- */
   var videos = Array.prototype.slice.call(document.querySelectorAll('.hero__video'));
   var current = 0;
-  var playing = false;
 
-  if (videos.length) {
-    // Ensure only first is active initially
-    videos.forEach(function(v, i){
-      if (i !== 0) v.classList.remove('is-active');
-      v.addEventListener('ended', onEnded);
-      v.addEventListener('error', onError);
-    });
+  if (!videos.length) return;
 
-    function activate(i){
-      if (i === current && videos[i].classList.contains('is-active')) return;
-      videos[current].classList.remove('is-active');
-      videos[current].pause();
-      try { videos[current].currentTime = 0; } catch(e){}
-      current = (i + videos.length) % videos.length;
-      videos[current].classList.add('is-active');
-      videos[current].currentTime = 0;
-      playCurrent();
+  function activate(i){
+    // Hide current
+    videos[current].classList.remove('is-active');
+    videos[current].pause();
+    try { videos[current].currentTime = 0; } catch(e){}
+
+    // Move to next
+    current = (i + videos.length) % videos.length;
+
+    var v = videos[current];
+    v.classList.add('is-active');
+    try { v.currentTime = 0; } catch(e){}
+
+    var p = v.play();
+    if (p && typeof p.catch === 'function') {
+      p.catch(function(){ /* autoplay blocked */ });
     }
+  }
 
-    function playCurrent(){
-      var v = videos[current];
-      var p = v.play();
-      if (p && typeof p.catch === 'function') {
-        p.catch(function(){ /* autoplay blocked — user gesture needed */ });
+  // Attach ended + error handlers to ALL videos
+  videos.forEach(function(v, i){
+    if (i !== 0) v.classList.remove('is-active');
+
+    v.addEventListener('ended', function(){
+      if (videos[current] === v) {
+        activate(current + 1);
       }
-      playing = true;
-    }
-
-    function onEnded(){
-      activate(current + 1);
-    }
-
-    function onError(){
-      // Skip broken video
-      activate(current + 1);
-    }
-
-    // Start first video
-    playCurrent();
-
-    // Try play on first user interaction (autoplay policy)
-    ['click','touchstart','keydown'].forEach(function(ev){
-      window.addEventListener(ev, function once(){
-        if (!playing) playCurrent();
-        window.removeEventListener(ev, once);
-      }, { once: true, passive: true });
     });
 
-    // Pause when hero not visible
-    if ('IntersectionObserver' in window) {
-      var hero = document.querySelector('.hero');
-      if (hero) {
-        new IntersectionObserver(function(entries){
-          entries.forEach(function(e){
-            if (e.isIntersecting) {
-              if (!videos[current].paused) return;
-              playCurrent();
-            } else {
-              videos[current].pause();
+    v.addEventListener('error', function(){
+      if (videos[current] === v) {
+        activate(current + 1);
+      }
+    });
+  });
+
+  // Start video 1
+  var first = videos[0];
+  var p = first.play();
+  if (p && typeof p.catch === 'function') {
+    p.catch(function(){ /* autoplay blocked — will retry on user gesture */ });
+  }
+
+  // Fallback: play on first user interaction
+  ['click','touchstart','keydown'].forEach(function(ev){
+    window.addEventListener(ev, function once(){
+      if (videos[current].paused) {
+        var pp = videos[current].play();
+        if (pp && typeof pp.catch === 'function') pp.catch(function(){});
+      }
+      window.removeEventListener(ev, once);
+    }, { once: true, passive: true });
+  });
+
+  // Pause when hero not visible
+  if ('IntersectionObserver' in window) {
+    var hero = document.querySelector('.hero');
+    if (hero) {
+      new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if (e.isIntersecting) {
+            if (videos[current].paused) {
+              var pp = videos[current].play();
+              if (pp && typeof pp.catch === 'function') pp.catch(function(){});
             }
-          });
-        }, { threshold: 0.05 }).observe(hero);
-      }
+          } else {
+            videos[current].pause();
+          }
+        });
+      }, { threshold: 0.05 }).observe(hero);
     }
+  }
 
-    // Pause when tab hidden
-    document.addEventListener('visibilitychange', function(){
-      if (document.hidden) {
-        videos[current].pause();
-      } else {
-        playCurrent();
-      }
-    });
-
-    // Reduced motion — just show first frame, don't autoplay
-    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduced) {
+  // Pause when tab hidden
+  document.addEventListener('visibilitychange', function(){
+    if (document.hidden) {
       videos[current].pause();
-      videos[current].removeAttribute('autoplay');
+    } else {
+      var pp = videos[current].play();
+      if (pp && typeof pp.catch === 'function') pp.catch(function(){});
     }
+  });
+
+  // Reduced motion
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced) {
+    videos[current].pause();
   }
 
 })();
