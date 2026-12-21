@@ -199,21 +199,21 @@
           <div class="tnj-footer-col">
             <h4>Explore</h4>
             <ul class="tnj-footer-links">
-              <li><a href="#top">Home</a></li>
-              <li><a href="#about">About Us</a></li>
-              <li><a href="#collections">Collections</a></li>
-              <li><a href="#reviews">Reviews</a></li>
-              <li><a href="#visit">Visit Us</a></li>
+              <li><a href="/index.html">Home</a></li>
+              <li><a href="/about.html">About Us</a></li>
+              <li><a href="/collections.html">Collections</a></li>
+              <li><a href="/reviews.html">Reviews</a></li>
+              <li><a href="/visit-us.html">Visit Us</a></li>
             </ul>
           </div>
 
           <div class="tnj-footer-col">
             <h4>Services</h4>
             <ul class="tnj-footer-links">
-              <li><a href="#exchange">Old Gold Exchange</a></li>
-              <li><a href="#collections">Bridal Sets</a></li>
-              <li><a href="#collections">Diamond Rings</a></li>
-              <li><a href="#collections">Custom Design</a></li>
+              <li><a href="/exchange.html">Old Gold Exchange</a></li>
+              <li><a href="/collections.html">Bridal Sets</a></li>
+              <li><a href="/collections.html">Diamond Rings</a></li>
+              <li><a href="/collections.html">Custom Design</a></li>
             </ul>
           </div>
 
