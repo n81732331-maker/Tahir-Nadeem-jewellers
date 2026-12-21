@@ -34,7 +34,7 @@
   }
   .tnj-header{
     position:sticky;top:0;z-index:1000;
-    background:linear-gradient(180deg,#0e2556 0%,#0b1f4b 55%,#081738 100%);
+    background:#01234d;
     box-shadow:0 6px 24px rgba(3,10,30,.35);
     transition:box-shadow .3s ease;
   }
@@ -53,9 +53,9 @@
   .tnj-logo{display:flex;align-items:center;text-decoration:none;}
   .tnj-logo img{
     height:62px;width:auto;object-fit:contain;display:block;
-    border-radius:8px;
-    border:1px solid rgba(201,164,76,.75);
-    box-shadow:0 0 0 3px rgba(201,164,76,.12),0 6px 16px rgba(0,0,0,.35);
+    border:none;
+    border-radius:0;
+    box-shadow:none;
     transition:height .3s ease,transform .3s ease;
   }
   .tnj-header.scrolled .tnj-logo img{height:50px;}
@@ -111,7 +111,7 @@
   /* Mobile drawer */
   .tnj-mobile{
     position:fixed;top:0;right:0;bottom:0;width:min(86vw,340px);
-    background:linear-gradient(180deg,#0e2556 0%,#071433 100%);
+    background:#01234d;
     border-left:1px solid rgba(201,164,76,.5);
     transform:translateX(100%);visibility:hidden;
     transition:transform .4s ease,visibility .4s;
@@ -119,8 +119,7 @@
   }
   .tnj-mobile.open{transform:translateX(0);visibility:visible;box-shadow:-20px 0 60px rgba(0,0,0,.45);}
   .tnj-mobile .m-logo{
-    height:56px;width:auto;border-radius:8px;
-    border:1px solid rgba(201,164,76,.7);display:block;
+    height:56px;width:auto;border:none;display:block;
   }
   .tnj-mobile .close{
     background:none;border:1px solid rgba(201,164,76,.5);border-radius:50%;
