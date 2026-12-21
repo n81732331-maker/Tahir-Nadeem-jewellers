@@ -24,7 +24,7 @@
     instagram:  '',   // Instagram link yahan likhein
     mapUrl:     'https://www.google.com/maps?q=Chaper+Bazar+Rd+Chakwal',
     since:      1995, // sahi saal confirm karein
-    logo:       'https://ambassadorexecutive.online/wp-content/uploads/2026/12/logo.jpeg'
+    logo:       'https://iili.io/uwdioAmC.jpg'
   };
 
   /* ---------- Styles ---------- */
