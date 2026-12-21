@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visit Us | Tahir Nadeem Jewellers — Chakwal</title>
+<meta name="description" content="Visit Tahir Nadeem Jewellers in Chaper Bazar Rd, Chakwal. Open daily, closes 6:30 pm. Call 0313 1701029 or message us on WhatsApp.">
+<meta name="theme-color" content="#0b1f4b">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+/* =========================================================
+   TNJ — VISIT US PAGE
+========================================================= */
+:root{
+  --navy:#0b1f4b;
+  --navy-2:#102a63;
+  --navy-3:#163a84;
+  --gold:#c9a44c;
+  --gold-2:#e2c47a;
+  --gold-soft:#f1e3bd;
+  --ink:#0f1526;
+  --muted:#6b7488;
+  --line:#e6e2d8;
+  --bg:#ffffff;
+  --bg-soft:#f8f6f0;
+  --max:1240px;
+  --radius:16px;
+}
+
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:'Montserrat',system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;margin:0;}
+a{text-decoration:none;color:inherit;}
+img{max-width:100%;display:block;}
+button{font-family:inherit;}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px;}
+.eyebrow{
+  font-size:11px;letter-spacing:.42em;text-transform:uppercase;
+  color:var(--gold);font-weight:600;margin-bottom:14px;
+}
+.section-title{
+  font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.06;color:var(--navy);
+}
+.section-title em{font-style:italic;color:var(--gold);}
+.section-sub{
+  color:var(--muted);font-size:.93rem;line-height:1.85;
+  max-width:620px;margin-top:14px;
+}
+.rule{
+  width:64px;height:1px;margin:22px 0;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);
+}
+.center{text-align:center;}
+.center .rule{margin-left:auto;margin-right:auto;}
+.center .section-sub{margin-left:auto;margin-right:auto;}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:14px 28px;
+  font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;
+  letter-spacing:.24em;text-transform:uppercase;cursor:pointer;
+  transition:all .35s ease;border:1px solid transparent;
+  text-decoration:none;
+}
+.btn--gold{background:var(--gold);color:var(--navy);border-color:var(--gold);}
+.btn--gold:hover{background:var(--gold-2);border-color:var(--gold-2);transform:translateY(-2px);}
+.btn--ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn--ghost:hover{background:#fff;color:var(--navy);border-color:#fff;}
+.btn--navy{background:var(--navy);color:#fff;border-color:var(--navy);}
+.btn--navy:hover{background:var(--gold);color:var(--navy);border-color:var(--gold);}
+.btn--outline{background:transparent;color:var(--navy);border-color:var(--navy);}
+.btn--outline:hover{background:var(--navy);color:#fff;}
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+.page-head{
+  position:relative;padding:70px 0 60px;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(201,164,76,.12), transparent 45%),
+    linear-gradient(180deg,#0b1f4b 0%,#102a63 60%,#163a84 100%);
+  color:#fff;overflow:hidden;
+}
+.page-head::before{
+  content:"";position:absolute;inset:0;opacity:.05;
+  background-image:
+    radial-gradient(circle at 80% 10%, #e2c47a 0, transparent 40%),
+    radial-gradient(circle at 10% 90%, #e2c47a 0, transparent 40%);
+  pointer-events:none;
+}
+.page-head .wrap{position:relative;z-index:2;}
+.crumbs{
+  font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;
+  color:rgba(255,255,255,.7);margin-bottom:20px;
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+}
+.crumbs a{color:var(--gold-2);}
+.crumbs i{font-size:8px;opacity:.6;}
+.page-head h1{
+  font-size:clamp(2.4rem,5.5vw,4rem);line-height:1.04;color:#fff;
+}
+.page-head h1 em{font-style:italic;color:var(--gold-2);}
+.page-head p{
+  color:rgba(255,255,255,.82);font-size:.95rem;line-height:1.85;
+  max-width:620px;margin:18px 0 0;font-weight:300;
+}
+.page-head .rule{
+  margin:22px 0 0;width:70px;
+  background:linear-gradient(90deg,transparent,var(--gold-2),transparent);
+}
+
+/* =========================================================
+   VISIT / CONTACT
+========================================================= */
+.visit{padding:110px 0;background:var(--bg-soft);}
+.visit__grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:50px;
+  align-items:stretch;
+}
+.info-card{
+  background:#fff;border-radius:var(--radius);
+  padding:38px;border:1px solid var(--line);
+  box-shadow:0 10px 30px rgba(11,31,75,.06);
+  display:flex;flex-direction:column;
+}
+.info-card .row{
+  display:flex;gap:16px;padding:16px 0;
+  border-bottom:1px solid var(--line);
+  align-items:flex-start;
+}
+.info-card .row:last-of-type{border-bottom:none;}
+.info-card .row i{
+  width:44px;height:44px;border-radius:50%;
+  background:var(--navy);color:var(--gold-2);
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:15px;flex:0 0 auto;
+}
+.info-card .row div strong{
+  display:block;font-size:10px;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--gold);
+  margin-bottom:5px;font-weight:600;
+}
+.info-card .row div span{
+  font-size:.95rem;color:#1e2638;line-height:1.55;
+  display:block;
+}
+.info-card .row div a{color:#1e2638;}
+.info-card .row div a:hover{color:var(--gold);}
+.info-card .row div small{
+  display:block;font-size:11px;color:var(--muted);
+  margin-top:4px;letter-spacing:.02em;
+}
+.info-card .status{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 12px;
+  background:#e8f7ee;color:#1a8a4d;
+  border-radius:999px;
+  font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  font-weight:600;margin-top:6px;
+}
+.info-card .status i{font-size:8px;}
+
+.contact-actions{
+  display:flex;gap:12px;margin-top:26px;flex-wrap:wrap;
+  padding-top:22px;border-top:1px solid var(--line);
+}
+
+.map{
+  border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);
+  box-shadow:0 10px 30px rgba(11,31,75,.06);
+  min-height:460px;background:#e9e4d8;
+  position:relative;
+}
+.map iframe{
+  width:100%;height:100%;min-height:460px;border:0;display:block;
+}
+.map__directions{
+  position:absolute;left:16px;bottom:16px;z-index:2;
+  display:inline-flex;align-items:center;gap:10px;
+  padding:12px 18px;
+  background:#fff;color:var(--navy);
+  border-radius:999px;
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  font-weight:600;
+  box-shadow:0 12px 30px rgba(0,0,0,.18);
+  transition:all .3s ease;
+}
+.map__directions:hover{
+  background:var(--gold);color:var(--navy);
+}
+.map__directions i{font-size:12px;}
+
+/* =========================================================
+   HOURS STRIP
+========================================================= */
+.hours{
+  background:var(--navy);color:#fff;padding:44px 0;
+  position:relative;
+}
+.hours::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);
+}
+.hours-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:22px;
+  text-align:center;
+}
+.hours-item .day{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.4rem;color:var(--gold-2);display:block;margin-bottom:6px;
+}
+.hours-item .time{
+  font-size:12px;letter-spacing:.12em;color:rgba(255,255,255,.85);
+  display:block;font-weight:500;
+}
+.hours-item .status{
+  font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;
+  color:rgba(255,255,255,.55);display:block;margin-top:6px;
+}
+
+/* =========================================================
+   GET IN TOUCH (channels)
+========================================================= */
+.channels{padding:110px 0;background:#fff;}
+.channels-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+  margin-top:56px;
+}
+.channel-card{
+  background:var(--bg-soft);border-radius:var(--radius);
+  padding:34px 28px;border:1px solid var(--line);
+  text-align:center;
+  transition:transform .4s ease, box-shadow .4s ease, border-color .4s ease;
+}
+.channel-card:hover{
+  transform:translateY(-6px);
+  border-color:var(--gold);
+  box-shadow:0 24px 50px rgba(11,31,75,.14);
+}
+.channel-card .icon{
+  width:60px;height:60px;border-radius:50%;
+  background:var(--navy);color:var(--gold-2);
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:22px;margin-bottom:20px;
+}
+.channel-card h3{
+  font-size:1.45rem;color:var(--navy);margin-bottom:8px;line-height:1.15;
+}
+.channel-card h3 em{font-style:italic;color:var(--gold);}
+.channel-card p{
+  font-size:.86rem;line-height:1.8;color:var(--muted);margin:0 0 20px;
+}
+.channel-card .link{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--navy);font-weight:600;
+  border-bottom:1px solid var(--gold);padding-bottom:3px;
+  transition:color .25s ease, gap .25s ease;
+}
+.channel-card .link:hover{color:var(--gold);gap:12px;}
+
+/* =========================================================
+   CTA STRIP
+========================================================= */
+.cta-strip{
+  position:relative;padding:80px 0;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,var(--navy) 0%,var(--navy-3) 100%);
+  text-align:center;
+}
+.cta-strip::before{
+  content:"";position:absolute;inset:0;opacity:.12;
+  background-image:
+    radial-gradient(circle at 20% 30%,var(--gold) 0,transparent 22%),
+    radial-gradient(circle at 80% 70%,var(--gold) 0,transparent 24%);
+}
+.cta-strip .wrap{position:relative;z-index:2;}
+.cta-strip h2{
+  font-size:clamp(2rem,4vw,2.8rem);color:#fff;line-height:1.1;
+}
+.cta-strip h2 em{font-style:italic;color:var(--gold-2);}
+.cta-strip p{
+  color:rgba(255,255,255,.8);font-size:.95rem;line-height:1.8;
+  max-width:560px;margin:16px auto 28px;
+}
+.cta-strip .actions{
+  display:flex;gap:14px;justify-content:center;flex-wrap:wrap;
+}
+
+/* Floating WhatsApp / Call */
+.float{
+  position:fixed;right:22px;bottom:22px;z-index:900;
+  display:flex;flex-direction:column;gap:10px;
+}
+.float a{
+  width:52px;height:52px;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:20px;color:#fff;
+  box-shadow:0 10px 26px rgba(0,0,0,.24);
+  transition:transform .25s ease;
+}
+.float a:hover{transform:translateY(-3px) scale(1.04);}
+.float .wa{background:#25D366;}
+.float .call{background:var(--navy);}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+@media (max-width:1080px){
+  .channels-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:900px){
+  .visit{padding:80px 0;}
+  .visit__grid{grid-template-columns:1fr;gap:36px;}
+  .map{min-height:380px;}
+  .map iframe{min-height:380px;}
+  .hours-grid{grid-template-columns:repeat(2,1fr);gap:26px;}
+  .channels{padding:80px 0;}
+}
+@media (max-width:560px){
+  .page-head{padding:50px 0 44px;}
+  .visit{padding:60px 0;}
+  .info-card{padding:28px 22px;}
+  .info-card .row i{width:38px;height:38px;font-size:13px;}
+  .hours-grid{grid-template-columns:1fr;gap:20px;}
+  .channels-grid{grid-template-columns:1fr;gap:18px;}
+  .cta-strip .actions{flex-direction:column;max-width:280px;margin:0 auto;}
+  .cta-strip .actions .btn{width:100%;}
+  .float{right:14px;bottom:14px;}
+  .float a{width:46px;height:46px;font-size:18px;}
+}
+</style>
+</head>
+<body>
+
+<!-- =========================================================
+     HEADER — injected by navbar.js (same as index.html)
+========================================================= -->
+<div id="tnjHeader"></div>
+
+<!-- =========================================================
+     PAGE HEADER
+========================================================= -->
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <i class="fa-solid fa-chevron-right"></i>
+      <span>Visit Us</span>
+    </nav>
+    <h1>Visit <em>Our Store</em></h1>
+    <div class="rule"></div>
+    <p>
+      Walk into our store in Sarafa Bazar, Chakwal — or reach out on
+      call/WhatsApp and we'll be happy to help you find your next piece.
+    </p>
+  </div>
+</section>
+
+<!-- =========================================================
+     VISIT / CONTACT
+========================================================= -->
+<section class="visit" id="visit">
+  <div class="wrap center">
+    <p class="eyebrow">Find Us</p>
+    <h2 class="section-title">Come See Us in <em>Chakwal</em></h2>
+    <div class="rule"></div>
+    <p class="section-sub">
+      Chaper Bazar Rd, Chakwal — the heart of Sarafa Bazar. Easy to find,
+      easy to reach, and always welcoming.
+    </p>
+  </div>
+
+  <div class="wrap">
+    <div class="visit__grid">
+
+      <div class="info-card">
+        <div class="row">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <strong>Address</strong>
+            <span>Chaper Bazar Rd, Chakwal, Punjab, Pakistan</span>
+            <small>Sarafa Bazar — the heart of Chakwal's jewellery district</small>
+          </div>
+        </div>
+
+        <div class="row">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <strong>Phone</strong>
+            <span><a href="tel:+923131701029">0313 1701029</a></span>
+            <small>Call us for any enquiry or to confirm availability</small>
+          </div>
+        </div>
+
+        <div class="row">
+          <i class="fa-solid fa-clock"></i>
+          <div>
+            <strong>Hours</strong>
+            <span>Open · Closes 6:30 pm</span>
+            <span class="status"><i class="fa-solid fa-circle"></i> Open Now</span>
+          </div>
+        </div>
+
+        <div class="row">
+          <i class="fa-brands fa-facebook-f"></i>
+          <div>
+            <strong>Facebook</strong>
+            <span>
+              <a href="https://www.facebook.com/p/Tahir-Nadeem-Jewellers-TNJ-100057260208189"
+                 target="_blank" rel="noopener">Tahir Nadeem Jewellers – TNJ</a>
+            </span>
+            <small>Follow us for new arrivals &amp; offers</small>
+          </div>
+        </div>
+
+        <div class="row">
+          <i class="fa-brands fa-instagram"></i>
+          <div>
+            <strong>Instagram</strong>
+            <span>Products &amp; Services on Instagram</span>
+            <small>See our latest designs and stories</small>
+          </div>
+        </div>
+
+        <div class="contact-actions">
+          <a href="tel:+923131701029" class="btn btn--navy">
+            <i class="fa-solid fa-phone"></i> Call Now
+          </a>
+          <a href="https://wa.me/923131701029" target="_blank" rel="noopener"
+             class="btn btn--navy" style="background:#25D366;border-color:#25D366;">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="map">
+        <iframe
+          title="Tahir Nadeem Jewellers Location"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Chaper%20Bazar%20Rd%2C%20Chakwal&output=embed">
+        </iframe>
+        <a class="map__directions"
+           href="https://www.google.com/maps/dir/?api=1&destination=Chaper+Bazar+Rd,+Chakwal"
+           target="_blank" rel="noopener">
+          <i class="fa-solid fa-diamond-turn-right"></i> Get Directions
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     HOURS STRIP
+========================================================= -->
+<section class="hours" aria-label="Store hours">
+  <div class="wrap">
+    <div class="hours-grid">
+      <div class="hours-item">
+        <span class="day">Mon – Thu</span>
+        <span class="time">11:00 AM – 6:30 PM</span>
+        <span class="status">Open</span>
+      </div>
+      <div class="hours-item">
+        <span class="day">Friday</span>
+        <span class="time">11:00 AM – 6:30 PM</span>
+        <span class="status">Open</span>
+      </div>
+      <div class="hours-item">
+        <span class="day">Saturday</span>
+        <span class="time">11:00 AM – 6:30 PM</span>
+        <span class="status">Open</span>
+      </div>
+      <div class="hours-item">
+        <span class="day">Sunday</span>
+        <span class="time">Closed</span>
+        <span class="status">Closed</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     GET IN TOUCH (Channels)
+========================================================= -->
+<section class="channels">
+  <div class="wrap center">
+    <p class="eyebrow">Reach Out</p>
+    <h2 class="section-title">Get in <em>Touch</em></h2>
+    <div class="rule"></div>
+    <p class="section-sub">
+      Whether you have a question, want to check availability, or are ready
+      to start a custom design — we're just a call or message away.
+    </p>
+  </div>
+
+  <div class="wrap">
+    <div class="channels-grid">
+
+      <div class="channel-card">
+        <span class="icon"><i class="fa-solid fa-phone"></i></span>
+        <h3>Call <em>Us</em></h3>
+        <p>Speak directly with our team for any enquiry — product availability, pricing or custom orders.</p>
+        <a class="link" href="tel:+923131701029">
+          0313 1701029 <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="channel-card">
+        <span class="icon"><i class="fa-brands fa-whatsapp"></i></span>
+        <h3>WhatsApp <em>Us</em></h3>
+        <p>Send us a message or a photo — we'll reply with details, pricing or an estimate for old gold.</p>
+        <a class="link" href="https://wa.me/923131701029" target="_blank" rel="noopener">
+          Chat on WhatsApp <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="channel-card">
+        <span class="icon"><i class="fa-solid fa-location-dot"></i></span>
+        <h3>Visit <em>Us</em></h3>
+        <p>Come see our collections in person — Sarafa Bazar, Chakwal. We'd love to help you find your piece.</p>
+        <a class="link" href="https://www.google.com/maps/dir/?api=1&destination=Chaper+Bazar+Rd,+Chakwal" target="_blank" rel="noopener">
+          Get Directions <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CTA STRIP
+========================================================= -->
+<section class="cta-strip">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--gold-2);">We're Here to Help</p>
+    <h2>Looking for Something <em>Special</em>?</h2>
+    <p>
+      From bridal sets to everyday elegance — come explore our collections
+      or start a custom design with our craftsmen.
+    </p>
+    <div class="actions">
+      <a href="https://wa.me/923131701029?text=Hi%2C%20I%27d%20like%20to%20visit%20your%20store" target="_blank" rel="noopener" class="btn btn--gold">
+        <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+      </a>
+      <a href="tel:+923131701029" class="btn btn--ghost">
+        <i class="fa-solid fa-phone"></i> Call 0313 1701029
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     FLOATING WHATSAPP / CALL
+========================================================= -->
+<div class="float">
+  <a class="wa" href="https://wa.me/923131701029" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <a class="call" href="tel:+923131701029" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
+</div>
+
+<!-- =========================================================
+     FOOTER — injected by footer.js (same as index.html)
+========================================================= -->
+<div id="tnjFooter"></div>
+
+<script src="navbar.js" defer></script>
+<script src="footer.js" defer></script>
+
+</body>
+</html>
