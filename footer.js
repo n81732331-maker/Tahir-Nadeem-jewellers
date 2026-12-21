@@ -190,7 +190,7 @@
           <div class="tnj-footer-col tnj-footer-about">
             <h4>Our Story</h4>
             <p>${CONFIG.tagline}. Since ${CONFIG.since} — over ${year - CONFIG.since} years of crafting
-            21K &amp; 22K gold, certified diamonds and bespoke bridal sets for the families of Chakwal.</p>
+             22K gold, certified diamonds and bespoke bridal sets for the families of Chakwal.</p>
             <span class="tnj-footer-badge">
               <i class="fa-solid fa-shield-halved"></i> Hallmark Certified
             </span>
