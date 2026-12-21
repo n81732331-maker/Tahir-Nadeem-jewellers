@@ -181,7 +181,7 @@
   host.innerHTML = `
   <header class="tnj-header" id="tnjHeaderBar">
     <div class="tnj-wrap">
-      <a href="/index.html" class="tnj-logo" aria-label="Tahir Nadeem Jewellers Home">
+      <a href="https://tahir-nadeem-jewellers.pages.dev" class="tnj-logo" aria-label="Tahir Nadeem Jewellers Home">
         <img src="${CONFIG.logo}" alt="Tahir Nadeem Jewellers"
              onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
         <span class="fallback" style="display:none;">Tahir Nadeem Jewellers</span>
