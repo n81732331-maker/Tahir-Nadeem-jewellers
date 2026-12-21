@@ -59,8 +59,8 @@
   }
   .tnj-footer-logo{
     width:auto;
-    height:72px;
-    max-width:180px;
+    height:88px;
+    max-width:270px;
     object-fit:contain;
     background:transparent;
     border:none;
@@ -140,7 +140,7 @@
   @media (max-width:640px){
     .tnj-footer-grid{grid-template-columns:1fr;gap:30px;padding:38px 0 30px;}
     .tnj-footer-top{flex-direction:column;align-items:flex-start;gap:18px;}
-    .tnj-footer-logo{height:56px;max-width:140px;}
+    .tnj-footer-logo{height:68px;max-width:210px;}
     .tnj-top-btn{right:14px;bottom:128px;}
   }
   `;
