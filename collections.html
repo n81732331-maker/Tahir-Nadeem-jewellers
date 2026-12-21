@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collections | Tahir Nadeem Jewellers — Chakwal</title>
+<meta name="description" content="Explore the complete collection of Tahir Nadeem Jewellers — Ladies Rings, Tops, Chains, Bracelets, Earrings, Bridal Sets, Diamond Jewellery and more.">
+<meta name="theme-color" content="#0b1f4b">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+/* =========================================================
+   TNJ — COLLECTIONS PAGE
+========================================================= */
+:root{
+  --navy:#0b1f4b;
+  --navy-2:#102a63;
+  --navy-3:#163a84;
+  --gold:#c9a44c;
+  --gold-2:#e2c47a;
+  --gold-soft:#f1e3bd;
+  --ink:#0f1526;
+  --muted:#6b7488;
+  --line:#e6e2d8;
+  --bg:#ffffff;
+  --bg-soft:#f8f6f0;
+  --max:1240px;
+  --radius:16px;
+}
+
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:'Montserrat',system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;margin:0;}
+a{text-decoration:none;color:inherit;}
+img{max-width:100%;display:block;}
+button{font-family:inherit;}
+
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px;}
+.eyebrow{
+  font-size:11px;letter-spacing:.42em;text-transform:uppercase;
+  color:var(--gold);font-weight:600;margin-bottom:14px;
+}
+.section-title{
+  font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.06;color:var(--navy);
+}
+.section-title em{font-style:italic;color:var(--gold);}
+.rule{
+  width:64px;height:1px;margin:22px 0;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);
+}
+.center{text-align:center;}
+.center .rule{margin-left:auto;margin-right:auto;}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:14px 28px;
+  font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;
+  letter-spacing:.24em;text-transform:uppercase;cursor:pointer;
+  transition:all .35s ease;border:1px solid transparent;
+  text-decoration:none;
+}
+.btn--gold{background:var(--gold);color:var(--navy);border-color:var(--gold);}
+.btn--gold:hover{background:var(--gold-2);border-color:var(--gold-2);transform:translateY(-2px);}
+.btn--ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn--ghost:hover{background:#fff;color:var(--navy);border-color:#fff;}
+.btn--navy{background:var(--navy);color:#fff;border-color:var(--navy);}
+.btn--navy:hover{background:var(--gold);color:var(--navy);border-color:var(--gold);}
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+.page-head{
+  position:relative;padding:70px 0 60px;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(201,164,76,.12), transparent 45%),
+    linear-gradient(180deg,#0b1f4b 0%,#102a63 60%,#163a84 100%);
+  color:#fff;overflow:hidden;
+}
+.page-head::before{
+  content:"";position:absolute;inset:0;opacity:.05;
+  background-image:
+    radial-gradient(circle at 80% 10%, #e2c47a 0, transparent 40%),
+    radial-gradient(circle at 10% 90%, #e2c47a 0, transparent 40%);
+  pointer-events:none;
+}
+.page-head .wrap{position:relative;z-index:2;}
+.crumbs{
+  font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;
+  color:rgba(255,255,255,.7);margin-bottom:20px;
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+}
+.crumbs a{color:var(--gold-2);}
+.crumbs i{font-size:8px;opacity:.6;}
+.page-head h1{
+  font-size:clamp(2.4rem,5.5vw,4rem);line-height:1.04;color:#fff;
+}
+.page-head h1 em{font-style:italic;color:var(--gold-2);}
+.page-head p{
+  color:rgba(255,255,255,.82);font-size:.95rem;line-height:1.85;
+  max-width:620px;margin:18px 0 0;font-weight:300;
+}
+.page-head .rule{
+  margin:22px 0 0;width:70px;
+  background:linear-gradient(90deg,transparent,var(--gold-2),transparent);
+}
+
+/* =========================================================
+   FILTER TABS
+========================================================= */
+.filters{
+  background:#fff;border-bottom:1px solid var(--line);
+  position:sticky;top:73px;z-index:900;
+}
+.filters__inner{
+  max-width:var(--max);margin:0 auto;padding:0 24px;
+  display:flex;gap:6px;overflow-x:auto;
+  scrollbar-width:none;
+}
+.filters__inner::-webkit-scrollbar{display:none;}
+.filter-tab{
+  flex:0 0 auto;
+  background:none;border:none;cursor:pointer;
+  padding:20px 18px;
+  font-family:'Montserrat',sans-serif;font-size:11.5px;font-weight:500;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
+  position:relative;transition:color .25s ease;
+  white-space:nowrap;
+}
+.filter-tab::after{
+  content:"";position:absolute;left:18px;right:18px;bottom:0;
+  height:2px;background:var(--gold);transform:scaleX(0);
+  transition:transform .3s ease;transform-origin:center;
+}
+.filter-tab:hover{color:var(--navy);}
+.filter-tab.is-active{color:var(--navy);font-weight:600;}
+.filter-tab.is-active::after{transform:scaleX(1);}
+.filter-tab .count{
+  display:inline-block;font-size:9.5px;letter-spacing:.06em;
+  color:var(--gold);margin-left:6px;font-weight:600;
+}
+
+/* =========================================================
+   PRODUCT GRID
+========================================================= */
+.collections{padding:70px 0 90px;background:var(--bg-soft);}
+.collections__head{
+  display:flex;justify-content:space-between;align-items:flex-end;
+  gap:20px;flex-wrap:wrap;margin-bottom:44px;
+}
+.collections__head h2{
+  font-size:clamp(1.8rem,3.4vw,2.4rem);color:var(--navy);line-height:1.1;
+}
+.collections__head h2 em{font-style:italic;color:var(--gold);}
+.collections__meta{
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--muted);
+}
+.collections__meta strong{color:var(--navy);}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:22px;
+}
+
+/* ---------- Product card ---------- */
+.pcard{
+  position:relative;background:#fff;border-radius:var(--radius);
+  overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;
+  transition:transform .4s cubic-bezier(.22,.61,.36,1),
+             box-shadow .4s cubic-bezier(.22,.61,.36,1),
+             border-color .4s ease;
+  isolation:isolate;
+}
+.pcard:hover{
+  transform:translateY(-6px);
+  border-color:var(--gold);
+  box-shadow:0 26px 50px rgba(11,31,75,.16);
+}
+.pcard__media{
+  position:relative;width:100%;aspect-ratio:1/1;
+  overflow:hidden;background:#0b1733;
+}
+.pcard__media img{
+  width:100%;height:100%;object-fit:cover;display:block;
+  transition:transform .9s cubic-bezier(.22,.61,.36,1);
+}
+.pcard:hover .pcard__media img{transform:scale(1.08);}
+
+.pcard__badge{
+  position:absolute;top:14px;left:14px;z-index:2;
+  padding:6px 12px;
+  background:var(--navy);color:var(--gold-2);
+  border:1px solid rgba(201,164,76,.5);
+  border-radius:999px;
+  font-size:9px;letter-spacing:.2em;text-transform:uppercase;
+  font-weight:600;
+  backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
+}
+.pcard__badge--gold{background:var(--gold);color:var(--navy);border-color:var(--gold);}
+.pcard__badge--soon{
+  background:rgba(11,31,75,.9);color:var(--gold-2);
+  border:1px solid var(--gold);
+}
+
+.pcard__quick{
+  position:absolute;inset:auto 14px 14px 14px;z-index:2;
+  display:flex;gap:8px;
+  opacity:0;transform:translateY(10px);
+  transition:opacity .3s ease, transform .3s ease;
+}
+.pcard:hover .pcard__quick{opacity:1;transform:translateY(0);}
+.pcard__quick a{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:10px 8px;
+  background:rgba(255,255,255,.96);color:var(--navy);
+  border-radius:8px;
+  font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;
+  transition:background .25s ease, color .25s ease;
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+}
+.pcard__quick a:hover{background:var(--gold);color:var(--navy);}
+.pcard__quick a.wa{background:#25D366;color:#fff;}
+.pcard__quick a.wa:hover{background:#1ebe57;}
+
+.pcard__body{
+  padding:18px 18px 20px;
+  display:flex;flex-direction:column;gap:6px;
+}
+.pcard__cat{
+  font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--gold);font-weight:600;
+}
+.pcard__name{
+  font-family:'Cormorant Garamond',serif;font-weight:500;
+  font-size:1.3rem;line-height:1.15;color:var(--navy);margin:0;
+}
+.pcard__meta{
+  font-size:11px;color:var(--muted);line-height:1.5;margin:0;
+  letter-spacing:.02em;
+}
+.pcard__cta{
+  display:inline-flex;align-items:center;gap:8px;
+  margin-top:8px;
+  font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--navy);font-weight:600;
+  border-bottom:1px solid var(--gold);padding-bottom:3px;
+  align-self:flex-start;
+  transition:color .25s ease, gap .25s ease;
+}
+.pcard__cta:hover{color:var(--gold);gap:12px;}
+
+/* Watches — coming soon */
+.pcard--soon{cursor:not-allowed;pointer-events:none;}
+.pcard--soon .pcard__media img{filter:grayscale(.6) brightness(.65);}
+.pcard--soon:hover{transform:none;box-shadow:0 10px 30px rgba(11,31,75,.06);border-color:var(--line);}
+.pcard--soon .pcard__cta{color:var(--muted);border-bottom-color:var(--line);}
+.pcard--soon .pcard__quick{display:none;}
+
+.empty-state{
+  text-align:center;padding:80px 20px;
+  border:1px dashed var(--line);border-radius:var(--radius);
+  background:#fff;
+}
+.empty-state i{font-size:40px;color:var(--gold);margin-bottom:16px;}
+.empty-state h3{font-size:1.8rem;color:var(--navy);margin-bottom:8px;}
+.empty-state p{color:var(--muted);font-size:.9rem;margin:0;}
+
+/* =========================================================
+   CTA STRIP
+========================================================= */
+.cta-strip{
+  position:relative;padding:80px 0;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,var(--navy) 0%,var(--navy-3) 100%);
+  text-align:center;
+}
+.cta-strip::before{
+  content:"";position:absolute;inset:0;opacity:.12;
+  background-image:
+    radial-gradient(circle at 20% 30%,var(--gold) 0,transparent 22%),
+    radial-gradient(circle at 80% 70%,var(--gold) 0,transparent 24%);
+}
+.cta-strip .wrap{position:relative;z-index:2;}
+.cta-strip h2{
+  font-size:clamp(2rem,4vw,2.8rem);color:#fff;line-height:1.1;
+}
+.cta-strip h2 em{font-style:italic;color:var(--gold-2);}
+.cta-strip p{
+  color:rgba(255,255,255,.8);font-size:.95rem;line-height:1.8;
+  max-width:560px;margin:16px auto 28px;
+}
+.cta-strip .actions{
+  display:flex;gap:14px;justify-content:center;flex-wrap:wrap;
+}
+
+/* Floating WhatsApp / Call */
+.float{
+  position:fixed;right:22px;bottom:22px;z-index:900;
+  display:flex;flex-direction:column;gap:10px;
+}
+.float a{
+  width:52px;height:52px;border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:20px;color:#fff;
+  box-shadow:0 10px 26px rgba(0,0,0,.24);
+  transition:transform .25s ease;
+}
+.float a:hover{transform:translateY(-3px) scale(1.04);}
+.float .wa{background:#25D366;}
+.float .call{background:var(--navy);}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+@media (max-width:1080px){
+  .grid{grid-template-columns:repeat(3,1fr);}
+}
+@media (max-width:860px){
+  .grid{grid-template-columns:repeat(2,1fr);gap:18px;}
+  .filters{top:66px;}
+}
+@media (max-width:560px){
+  .page-head{padding:50px 0 44px;}
+  .collections{padding:50px 0 70px;}
+  .grid{grid-template-columns:1fr;}
+  .filters__inner{padding:0 14px;}
+  .filter-tab{padding:16px 14px;font-size:10.5px;}
+  .float{right:14px;bottom:14px;}
+  .float a{width:46px;height:46px;font-size:18px;}
+  .cta-strip .actions{flex-direction:column;max-width:280px;margin:0 auto;}
+  .cta-strip .actions .btn{width:100%;}
+}
+</style>
+</head>
+<body>
+
+<!-- =========================================================
+     HEADER — injected by navbar.js (same as index.html)
+========================================================= -->
+<div id="tnjHeader"></div>
+
+<!-- =========================================================
+     PAGE HEADER
+========================================================= -->
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <i class="fa-solid fa-chevron-right"></i>
+      <span>Collections</span>
+    </nav>
+    <h1>Our <em>Collections</em></h1>
+    <div class="rule"></div>
+    <p>
+      From timeless 22K gold to brilliant diamonds — explore every category
+      carefully curated for elegance, purity and craftsmanship.
+    </p>
+  </div>
+</section>
+
+<!-- =========================================================
+     FILTER TABS
+========================================================= -->
+<div class="filters" role="tablist" aria-label="Collection categories">
+  <div class="filters__inner" id="filterTabs">
+    <button class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">
+      All <span class="count">06</span>
+    </button>
+    <button class="filter-tab" data-filter="rings" role="tab" aria-selected="false">
+      Rings <span class="count">04</span>
+    </button>
+    <button class="filter-tab" data-filter="tops" role="tab" aria-selected="false">
+      Tops <span class="count">04</span>
+    </button>
+    <button class="filter-tab" data-filter="chains" role="tab" aria-selected="false">
+      Chains <span class="count">04</span>
+    </button>
+    <button class="filter-tab" data-filter="bracelets" role="tab" aria-selected="false">
+      Bracelets <span class="count">04</span>
+    </button>
+    <button class="filter-tab" data-filter="earrings" role="tab" aria-selected="false">
+      Earrings <span class="count">04</span>
+    </button>
+    <button class="filter-tab" data-filter="watches" role="tab" aria-selected="false">
+      Watches <span class="count">01</span>
+    </button>
+  </div>
+</div>
+
+<!-- =========================================================
+     PRODUCT GRID
+     — Every card uses a DIFFERENT image URL from index.html —
+========================================================= -->
+<section class="collections" aria-labelledby="gridTitle">
+  <div class="wrap">
+    <div class="collections__head">
+      <div>
+        <p class="eyebrow">Shop by Category</p>
+        <h2 id="gridTitle">Explore Our <em>Jewellery</em></h2>
+      </div>
+      <div class="collections__meta">
+        Showing <strong id="visibleCount">06</strong> of <strong>06</strong> pieces
+      </div>
+    </div>
+
+    <div class="grid" id="productGrid">
+
+      <!-- ============ RINGS (4) ============ -->
+      <article class="pcard" data-cat="rings">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://images.openai.com/static-rsc-4/OJHNGvthsaHOiHCAFQqvY9bcu0xF1jhCduth7qIT8Bav_eaaA5LgtCJIZbM8Rt1QVfUTyrajGlnSI-p0rvEpKwPze-ttFo0P8w9KNgymurLYEZKLVnqAn5ZLXm_8u0X4sllPV3v71_Wk_wS5PsTe5gT2kWfztyRjThO5aspS2oX9EeUuQjBsttyDEXs6GSCI?purpose=fullsize"
+               alt="Ladies Gold Ring" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20ring" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Rings</span>
+          <h3 class="pcard__name">Classic Solitaire Ring</h3>
+          <p class="pcard__meta">22K gold · Adjustable size</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Classic%20Solitaire%20Ring" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="rings">
+        <div class="pcard__media">
+          <span class="pcard__badge pcard__badge--gold">Bestseller</span>
+          <img src="https://images.openai.com/static-rsc-4/BUuZfcjpEKNBzG02DIvxowtEqncFgylneMEA1KkPw4W4Nu3o3PZ3dlXbk8LOygwrfrQZQ4RBQAf73qjoWGc71ugGRuiA4UpUAWpZ8DP_iLsulJInoxvUx_ypvwyd1FIvK3sP9Q9njoSzOiiHBOy-EnxkY_AmQxyX2dF7K5BdrTnbPbQJqa7uNKLXBA9vshNR?purpose=fullsize"
+               alt="Diamond Ring" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20diamond%20ring" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Rings</span>
+          <h3 class="pcard__name">Diamond Solitaire</h3>
+          <p class="pcard__meta">Certified diamond · 22K gold band</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Diamond%20Solitaire" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="rings">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://iili.io/QfqejfXW.jpg"
+               alt="Gold Ring" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20gold%20ring" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Rings</span>
+          <h3 class="pcard__name">Textured Gold Band</h3>
+          <p class="pcard__meta">22K gold · Everyday wear</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Textured%20Gold%20Band" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="rings">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://iili.io/936jaNbg.jpg"
+               alt="Statement Ring" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20statement%20ring" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Rings</span>
+          <h3 class="pcard__name">Statement Ring</h3>
+          <p class="pcard__meta">22K gold · Intricate design</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Statement%20Ring" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <!-- ============ TOPS (4) ============ -->
+      <article class="pcard" data-cat="tops">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://iili.io/CXv9fiBD.jpg"
+               alt="Gold Tops" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20top" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Tops</span>
+          <h3 class="pcard__name">Classic Gold Top</h3>
+          <p class="pcard__meta">22K gold · Lightweight</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Classic%20Gold%20Top" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="tops">
+        <div class="pcard__media">
+          <span class="pcard__badge pcard__badge--gold">New</span>
+          <img src="https://iili.io/VSuCTTBq.jpg"
+               alt="Designer Top" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20designer%20top" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Tops</span>
+          <h3 class="pcard__name">Designer Gold Top</h3>
+          <p class="pcard__meta">22K gold · Intricate work</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Designer%20Gold%20Top" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="tops">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://iili.io/1ijZVbeF.jpg"
+               alt="Traditional Top" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20traditional%20top" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Tops</span>
+          <h3 class="pcard__name">Traditional Top</h3>
+          <p class="pcard__meta">22K gold · Bridal-friendly</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Traditional%20Top" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="tops">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://images.openai.com/static-rsc-4/4emDz945kbKbvHweAyykMTeHbOsKDaEEed0ft5Lo7e_n2tALUNcmJSQO5Hj5FhSwNa-RX-LxSrO0A_pRdnCM00w-woPlAbcVInizQOHtRqfGpACrwOtK9FidaXsaybAKzEjXVZ9lX37W0T32vlMolDV-b1S2O_3AiuaJSeKWHABUuW28YKZCjDlB-hoiYoek?purpose=fullsize"
+               alt="Everyday Top" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20everyday%20top" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Tops</span>
+          <h3 class="pcard__name">Everyday Top</h3>
+          <p class="pcard__meta">22K gold · Minimal design</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Everyday%20Top" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <!-- ============ CHAINS (4) ============ -->
+      <article class="pcard" data-cat="chains">
+        <div class="pcard__media">
+          <span class="pcard__badge pcard__badge--gold">Bestseller</span>
+          <img src="https://images.openai.com/static-rsc-4/zkX3ifKiaFhEGKplCi9QiuGkky9IDMOdl6rnfQ5wNAnhn-t_xox7Ydvv3ZMxsoqEUtmaO7KzhQbtWnJBuE7LdYrVPM-hROmvXj1-egz2ZwLdbEX5_WeKezQkUJ4HFiK5jgWIJ1cs6UlkclCRwrWWbYwLx-Ok48obu810409y94fXnE1pjIAxK9KYvbTrTvk0?purpose=fullsize"
+               alt="Gold Chain" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20chain" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Chains</span>
+          <h3 class="pcard__name">Rope Chain</h3>
+          <p class="pcard__meta">22K gold · 18" length</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Rope%20Chain" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="chains">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://images.openai.com/static-rsc-4/bHzIfefv_fdUUIhyW_5wa2Xp4o-aNn_Mv-T1wZZFZfS94xDDhOY2YfHGUZPQ36hnjjUD7bQ8cT6IqUq--g1ZOxvm4GH8Ub7cGeKeDe2N2-ODdH4SMPpuGl3lXvUAwR3LXPCgMVdYd_Syc1u68oByOT7TLExgbZVmW0wswNLblkKSA5O6y1WOU7A6R15ZhYKw?purpose=fullsize"
+               alt="Box Chain" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20box%20chain" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Chains</span>
+          <h3 class="pcard__name">Box Chain</h3>
+          <p class="pcard__meta">22K gold · Lightweight</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Box%20Chain" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="chains">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://images.openai.com/static-rsc-4/8sx2HyGUIvrjguolETa9uzgiRnv9zDCjbRr24KXrLO3JFw7fUBpsur3vbRSKO44n-6S5THq-aJSe56lWhBnK5GyD6PUqAFIajtOiVREsw8TNL_P1IQe8BO2mG4tBxkVom7HNPgXi0kPkLBK3MQJotxftlB_SahuktL4FvcWu5tKIV4CI9_Nskxj4n3Jorw0t?purpose=fullsize"
+               alt="Curb Chain" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20curb%20chain" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Chains</span>
+          <h3 class="pcard__name">Curb Chain</h3>
+          <p class="pcard__meta">22K gold · Statement</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Curb%20Chain" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="chains">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=700&q=80"
+               alt="Layered Chain" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20layered%20chain" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Chains</span>
+          <h3 class="pcard__name">Layered Chain</h3>
+          <p class="pcard__meta">22K gold · Modern style</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Layered%20Chain" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <!-- ============ BRACELETS (4) ============ -->
+      <article class="pcard" data-cat="bracelets">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=700&q=80"
+               alt="Gold Bracelet" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20bracelet" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Bracelets</span>
+          <h3 class="pcard__name">Classic Gold Bracelet</h3>
+          <p class="pcard__meta">22K gold · Adjustable</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Classic%20Gold%20Bracelet" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="bracelets">
+        <div class="pcard__media">
+          <span class="pcard__badge pcard__badge--gold">New</span>
+          <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=700&q=80"
+               alt="Charm Bracelet" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20charm%20bracelet" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Bracelets</span>
+          <h3 class="pcard__name">Charm Bracelet</h3>
+          <p class="pcard__meta">22K gold · Personalise with charms</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Charm%20Bracelet" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="bracelets">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80"
+               alt="Bangle Bracelet" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20bangle" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Bracelets</span>
+          <h3 class="pcard__name">Bangle Bracelet</h3>
+          <p class="pcard__meta">22K gold · Traditional design</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Bangle%20Bracelet" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="bracelets">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80"
+               alt="Tennis Bracelet" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20this%20tennis%20bracelet" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Bracelets</span>
+          <h3 class="pcard__name">Tennis Bracelet</h3>
+          <p class="pcard__meta">Diamond-studded · 22K gold</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Tennis%20Bracelet" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <!-- ============ EARRINGS (4) ============ -->
+      <article class="pcard" data-cat="earrings">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80"
+               alt="Gold Earrings" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20these%20earrings" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Earrings</span>
+          <h3 class="pcard__name">Classic Gold Earrings</h3>
+          <p class="pcard__meta">22K gold · Daily wear</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Classic%20Gold%20Earrings" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="earrings">
+        <div class="pcard__media">
+          <span class="pcard__badge pcard__badge--gold">Bestseller</span>
+          <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80&sat=-100"
+               alt="Jhumka Earrings" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20these%20jhumka%20earrings" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Earrings</span>
+          <h3 class="pcard__name">Traditional Jhumka</h3>
+          <p class="pcard__meta">22K gold · Bridal favourite</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Traditional%20Jhumka" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="earrings">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80&sat=-60"
+               alt="Diamond Studs" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20these%20studs" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Earrings</span>
+          <h3 class="pcard__name">Diamond Studs</h3>
+          <p class="pcard__meta">Certified diamond · 22K gold</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Diamond%20Studs" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="pcard" data-cat="earrings">
+        <div class="pcard__media">
+          <span class="pcard__badge">22K Gold</span>
+          <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=700&q=80&sat=-100"
+               alt="Drop Earrings" loading="lazy" decoding="async">
+          <div class="pcard__quick">
+            <a href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20these%20drop%20earrings" target="_blank" rel="noopener" class="wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+            <a href="tel:+923131701029"><i class="fa-solid fa-phone"></i> Call</a>
+          </div>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Ladies Earrings</span>
+          <h3 class="pcard__name">Drop Earrings</h3>
+          <p class="pcard__meta">22K gold · Contemporary</p>
+          <a class="pcard__cta" href="https://wa.me/923131701029?text=Hi%2C%20I%27m%20interested%20in%20Drop%20Earrings" target="_blank" rel="noopener">Enquire <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <!-- ============ WATCHES — COMING SOON ============ -->
+      <article class="pcard pcard--soon" data-cat="watches" aria-disabled="true" role="group" aria-label="Watches — coming soon">
+        <div class="pcard__media">
+          <span class="pcard__badge pcard__badge--soon">
+            <i class="fa-solid fa-clock" style="margin-right:5px;"></i>Coming Soon
+          </span>
+          <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=700&q=80"
+               alt="Watches — coming soon" loading="lazy" decoding="async">
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__cat">Signature Timepieces</span>
+          <h3 class="pcard__name">Watches</h3>
+          <p class="pcard__meta">A curated collection of watches is launching soon.</p>
+          <span class="pcard__cta" style="cursor:not-allowed;">
+            <i class="fa-solid fa-lock"></i> Launching Soon
+          </span>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="empty-state" id="emptyState" style="display:none;">
+      <i class="fa-solid fa-gem"></i>
+      <h3>No pieces in this category yet</h3>
+      <p>Try another category or contact us on WhatsApp for custom orders.</p>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CTA STRIP
+========================================================= -->
+<section class="cta-strip">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--gold-2);">Custom Orders</p>
+    <h2>Looking for Something <em>Unique</em>?</h2>
+    <p>
+      Share your idea with us — sketches to final polish, our craftsmen can create
+      a one-of-a-kind piece just for you.
+    </p>
+    <div class="actions">
+      <a href="https://wa.me/923131701029?text=Hi%2C%20I%20want%20a%20custom%20design" target="_blank" rel="noopener" class="btn btn--gold">
+        <i class="fa-brands fa-whatsapp"></i> Start a Custom Design
+      </a>
+      <a href="tel:+923131701029" class="btn btn--ghost">
+        <i class="fa-solid fa-phone"></i> Call 0313 1701029
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     FLOATING WHATSAPP / CALL
+========================================================= -->
+<div class="float">
+  <a class="wa" href="https://wa.me/923131701029" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <a class="call" href="tel:+923131701029" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
+</div>
+
+<!-- =========================================================
+     FOOTER — injected by footer.js (same as index.html)
+========================================================= -->
+<div id="tnjFooter"></div>
+
+<script src="navbar.js" defer></script>
+<script src="footer.js" defer></script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Filter tabs ---------- */
+  var tabs = document.querySelectorAll('.filter-tab');
+  var cards = document.querySelectorAll('#productGrid .pcard');
+  var visibleCountEl = document.getElementById('visibleCount');
+  var emptyState = document.getElementById('emptyState');
+
+  function applyFilter(filter){
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (filter === 'all') || (card.getAttribute('data-cat') === filter);
+      card.style.display = match ? '' : 'none';
+      if (match) shown++;
+    });
+    if (visibleCountEl) {
+      visibleCountEl.textContent = String(shown).padStart(2,'0');
+    }
+    if (emptyState) {
+      emptyState.style.display = shown === 0 ? 'block' : 'none';
+    }
+    tabs.forEach(function(tab){
+      var f = tab.getAttribute('data-filter');
+      var c = tab.querySelector('.count');
+      if (!c) return;
+      if (f === 'all') {
+        c.textContent = String(cards.length).padStart(2,'0');
+      } else {
+        var n = 0;
+        cards.forEach(function(card){ if (card.getAttribute('data-cat') === f) n++; });
+        c.textContent = String(n).padStart(2,'0');
+      }
+    });
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){
+        t.classList.remove('is-active');
+        t.setAttribute('aria-selected','false');
+      });
+      tab.classList.add('is-active');
+      tab.setAttribute('aria-selected','true');
+      applyFilter(tab.getAttribute('data-filter'));
+    });
+  });
+
+  /* ---------- Read hash (e.g. collections.html#rings) ---------- */
+  var hash = (window.location.hash || '').replace('#','').toLowerCase();
+  var valid = ['rings','tops','chains','bracelets','earrings','watches'];
+  if (hash && valid.indexOf(hash) !== -1) {
+    var t = document.querySelector('.filter-tab[data-filter="' + hash + '"]');
+    if (t) t.click();
+  } else {
+    applyFilter('all');
+  }
+})();
+</script>
+</body>
+</html>
