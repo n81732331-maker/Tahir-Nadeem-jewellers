@@ -23,7 +23,7 @@
     facebook:   'https://www.facebook.com/p/Tahir-Nadeem-Jewellers-TNJ-100057260208189',
     instagram:  '',   // Instagram link yahan likhein
     mapUrl:     'https://www.google.com/maps?q=Chaper+Bazar+Rd+Chakwal',
-    since:      1995, // sahi saal confirm karein
+    since:      1965,
     logo:       'https://iili.io/uwdioAmC.jpg'
   };
 
@@ -64,11 +64,11 @@
     display:flex;align-items:center;gap:14px;
   }
   .tnj-footer-logo{
-    width:56px;height:56px;border-radius:50%;
-    object-fit:cover;
-    border:2px solid var(--gold);
-    background:#fff;
-    box-shadow:0 6px 18px rgba(0,0,0,.35);
+    width:64px;height:64px;border-radius:50%;
+    object-fit:contain;
+    background:transparent;
+    padding:4px;
+    box-shadow:0 4px 12px rgba(0,0,0,.25);
     flex:none;
   }
   .tnj-footer-brand-text{
@@ -152,7 +152,7 @@
     .tnj-footer-grid{grid-template-columns:1fr;gap:30px;padding:38px 0 30px;}
     .tnj-footer-top{flex-direction:column;align-items:flex-start;gap:18px;}
     .tnj-footer-brand-text{font-size:1.55rem;}
-    .tnj-footer-logo{width:48px;height:48px;}
+    .tnj-footer-logo{width:54px;height:54px;}
     .tnj-top-btn{right:14px;bottom:128px;}
   }
   `;
