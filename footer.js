@@ -4,7 +4,7 @@
    - #tnjFooter ke andar footer inject karta hai
    - Current year auto-update
    - Back-to-top button
-   - Brand logo added
+   - Brand logo only (no text)
 ========================================================= */
 
 (function () {
@@ -61,24 +61,19 @@
     gap:20px;flex-wrap:wrap;
   }
   .tnj-footer-brand{
-    display:flex;align-items:center;gap:14px;
+    display:flex;align-items:center;
   }
   .tnj-footer-logo{
-    width:64px;height:64px;border-radius:50%;
+    width:auto;
+    height:72px;
+    max-width:180px;
     object-fit:contain;
     background:transparent;
-    padding:4px;
-    box-shadow:0 4px 12px rgba(0,0,0,.25);
-    flex:none;
-  }
-  .tnj-footer-brand-text{
-    font-family:'Cormorant Garamond',Georgia,serif;
-    font-size:1.8rem;line-height:1;letter-spacing:.03em;color:var(--gold-2);
-  }
-  .tnj-footer-brand-text small{
-    display:block;font-family:'Montserrat',sans-serif;
-    font-size:9px;letter-spacing:.36em;text-transform:uppercase;
-    color:var(--gold);margin-top:6px;font-weight:500;
+    border:none;
+    border-radius:0;
+    padding:0;
+    box-shadow:none;
+    display:block;
   }
   .tnj-footer-social{display:flex;gap:10px;}
   .tnj-footer-social a{
@@ -151,8 +146,7 @@
   @media (max-width:640px){
     .tnj-footer-grid{grid-template-columns:1fr;gap:30px;padding:38px 0 30px;}
     .tnj-footer-top{flex-direction:column;align-items:flex-start;gap:18px;}
-    .tnj-footer-brand-text{font-size:1.55rem;}
-    .tnj-footer-logo{width:54px;height:54px;}
+    .tnj-footer-logo{height:56px;max-width:140px;}
     .tnj-top-btn{right:14px;bottom:128px;}
   }
   `;
@@ -189,10 +183,6 @@
         <div class="tnj-footer-top">
           <div class="tnj-footer-brand">
             ${logoHTML}
-            <div class="tnj-footer-brand-text">
-              ${CONFIG.brand}
-              <small>Since ${CONFIG.since}</small>
-            </div>
           </div>
           <div class="tnj-footer-social" aria-label="Social media">
             ${social(CONFIG.facebook, 'fa-facebook-f', 'Facebook')}
@@ -205,7 +195,7 @@
 
           <div class="tnj-footer-col tnj-footer-about">
             <h4>Our Story</h4>
-            <p>${CONFIG.tagline}. For over ${year - CONFIG.since} years we have crafted
+            <p>${CONFIG.tagline}. Since ${CONFIG.since} — over ${year - CONFIG.since} years of crafting
             21K &amp; 22K gold, certified diamonds and bespoke bridal sets for the families of Chakwal.</p>
             <span class="tnj-footer-badge">
               <i class="fa-solid fa-shield-halved"></i> Hallmark Certified
@@ -275,7 +265,6 @@
   function init() {
     injectStyles();
 
-    /* Div pehle se ho ya na ho, footer us mein daalo */
     let holder = document.getElementById('tnjFooter');
     if (!holder) {
       holder = document.createElement('div');
