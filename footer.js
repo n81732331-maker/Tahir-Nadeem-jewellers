@@ -30,7 +30,7 @@
   /* ---------- Styles ---------- */
   const STYLES = `
   .tnj-footer{
-    --navy:#021530;
+    --navy:#01234d;
     --gold:#d9a441;
     --gold-2:#f6cf72;
     --gold-soft:#f8e3ae;
@@ -46,12 +46,6 @@
   .tnj-footer *{box-sizing:border-box;}
   .tnj-footer a{color:var(--gold-soft);text-decoration:none;transition:color .25s ease;}
   .tnj-footer a:hover{color:var(--gold-2);}
-  .tnj-footer::before{
-    content:"";position:absolute;inset:0;pointer-events:none;
-    background:
-      radial-gradient(circle at 15% 0%, rgba(217,164,65,.10), transparent 45%),
-      radial-gradient(circle at 85% 100%, rgba(217,164,65,.08), transparent 45%);
-  }
   .tnj-footer-wrap{max-width:1240px;margin:0 auto;padding:0 24px;position:relative;z-index:1;}
 
   .tnj-footer-top{
