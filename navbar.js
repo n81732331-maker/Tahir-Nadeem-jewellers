@@ -172,6 +172,7 @@
 
   /* ---------- Markup ---------- */
   var LINKS = `
+    <a href="/index.html">Home</a>
     <a href="/collections.html">Collections</a>
     <a href="/about.html">About</a>
     <a href="/exchange.html">Old Gold Exchange</a>
