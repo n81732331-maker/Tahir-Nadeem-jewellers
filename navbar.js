@@ -172,11 +172,11 @@
 
   /* ---------- Markup ---------- */
   var LINKS = `
-    <a href="#collections">Collections</a>
-    <a href="#about">About</a>
-    <a href="#exchange">Old Gold Exchange</a>
-    <a href="#reviews">Reviews</a>
-    <a href="#visit">Visit Us</a>`;
+    <a href="/collections.html">Collections</a>
+    <a href="/about.html">About</a>
+    <a href="/exchange.html">Old Gold Exchange</a>
+    <a href="/reviews.html">Reviews</a>
+    <a href="/visit-us.html">Visit Us</a>`;
 
   host.innerHTML = `
   <header class="tnj-header" id="tnjHeaderBar">
