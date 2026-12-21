@@ -517,208 +517,207 @@ img{max-width:100%;display:block;}
 
    
    
-   
-   <!-- ============================================================
+ <!-- ============================================================
      TNJ — MOTHER CATEGORY SECTION
      Ladies: Rings · Tops · Chains · Bracelets · Earrings
      + Watches (Coming Soon — locked)
 ============================================================ -->
 <style>
   :root{
-    --tnj-cat-navy:#0b1f4b;
-    --tnj-cat-navy-2:#102a63;
-    --tnj-cat-navy-3:#163a84;
-    --tnj-cat-gold:#c9a44c;
-    --tnj-cat-gold-2:#e2c47a;
-    --tnj-cat-gold-soft:#f1e3bd;
-    --tnj-cat-bg:#f8f6f0;
-    --tnj-cat-line:#e6e2d8;
-    --tnj-cat-ink:#0f1526;
-    --tnj-cat-muted:#6b7488;
-    --tnj-cat-radius:16px;
-    --tnj-cat-max:1240px;
+    --tnj-mc-navy:#0b1f4b;
+    --tnj-mc-navy-2:#102a63;
+    --tnj-mc-navy-3:#163a84;
+    --tnj-mc-gold:#c9a44c;
+    --tnj-mc-gold-2:#e2c47a;
+    --tnj-mc-gold-soft:#f1e3bd;
+    --tnj-mc-bg:#f8f6f0;
+    --tnj-mc-line:#e6e2d8;
+    --tnj-mc-ink:#0f1526;
+    --tnj-mc-muted:#6b7488;
+    --tnj-mc-radius:16px;
+    --tnj-mc-max:1240px;
   }
 
-  .tnj-cat{
+  .tnj-mc{
     padding:100px 0;
-    background:var(--tnj-cat-bg);
+    background:var(--tnj-mc-bg);
     font-family:'Montserrat',system-ui,-apple-system,sans-serif;
-    color:var(--tnj-cat-ink);
+    color:var(--tnj-mc-ink);
   }
-  .tnj-cat__wrap{max-width:var(--tnj-cat-max);margin:0 auto;padding:0 24px;}
+  .tnj-mc__wrap{max-width:var(--tnj-mc-max);margin:0 auto;padding:0 24px;}
 
   /* ---------- Head ---------- */
-  .tnj-cat__head{text-align:center;margin-bottom:56px;}
-  .tnj-cat__eyebrow{
+  .tnj-mc__head{text-align:center;margin-bottom:56px;}
+  .tnj-mc__eyebrow{
     font-size:11px;letter-spacing:.4em;text-transform:uppercase;
-    color:var(--tnj-cat-gold);font-weight:500;margin:0 0 14px;
+    color:var(--tnj-mc-gold);font-weight:500;margin:0 0 14px;
   }
-  .tnj-cat__title{
+  .tnj-mc__title{
     font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;
     font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.08;margin:0;
-    color:var(--tnj-cat-navy);
+    color:var(--tnj-mc-navy);
   }
-  .tnj-cat__title em{font-style:italic;color:var(--tnj-cat-gold);}
-  .tnj-cat__rule{
+  .tnj-mc__title em{font-style:italic;color:var(--tnj-mc-gold);}
+  .tnj-mc__rule{
     width:64px;height:1px;margin:22px auto;
-    background:linear-gradient(90deg,transparent,var(--tnj-cat-gold),transparent);
+    background:linear-gradient(90deg,transparent,var(--tnj-mc-gold),transparent);
   }
-  .tnj-cat__sub{
-    max-width:620px;margin:0 auto;color:var(--tnj-cat-muted);
+  .tnj-mc__sub{
+    max-width:620px;margin:0 auto;color:var(--tnj-mc-muted);
     font-size:.92rem;line-height:1.8;
   }
 
   /* ---------- Grid ---------- */
-  .tnj-cat__grid{
+  .tnj-mc__grid{
     display:grid;grid-template-columns:repeat(3,1fr);gap:26px;
   }
 
   /* ---------- Card ---------- */
-  .tnj-cat__card{
+  .tnj-mc__card{
     position:relative;display:block;
-    border-radius:var(--tnj-cat-radius);overflow:hidden;
+    border-radius:var(--tnj-mc-radius);overflow:hidden;
     background:#ffffff;text-decoration:none;color:inherit;
     box-shadow:0 10px 30px rgba(11,31,75,.08);
     transition:transform .4s cubic-bezier(.22,.61,.36,1),
                box-shadow .4s cubic-bezier(.22,.61,.36,1);
     isolation:isolate;
   }
-  .tnj-cat__card:hover{
+  .tnj-mc__card:hover{
     transform:translateY(-8px);
     box-shadow:0 26px 50px rgba(11,31,75,.16);
   }
-  .tnj-cat__card:focus-visible{
-    outline:2px solid var(--tnj-cat-gold);outline-offset:4px;
+  .tnj-mc__card:focus-visible{
+    outline:2px solid var(--tnj-mc-gold);outline-offset:4px;
   }
 
-  .tnj-cat__media{
+  .tnj-mc__media{
     position:relative;width:100%;aspect-ratio:4 / 5;
     overflow:hidden;background:#1a2a52;
   }
-  .tnj-cat__media img{
+  .tnj-mc__media img{
     width:100%;height:100%;object-fit:cover;display:block;
     transition:transform .9s cubic-bezier(.22,.61,.36,1);
   }
-  .tnj-cat__card:hover .tnj-cat__media img{transform:scale(1.08);}
+  .tnj-mc__card:hover .tnj-mc__media img{transform:scale(1.08);}
 
-  .tnj-cat__media::after{
+  .tnj-mc__media::after{
     content:"";position:absolute;inset:0;pointer-events:none;
     background:linear-gradient(180deg,rgba(11,31,75,0) 38%,
       rgba(11,31,75,.55) 72%,rgba(11,31,75,.95) 100%);
   }
 
   /* Body */
-  .tnj-cat__body{
+  .tnj-mc__body{
     position:absolute;inset:auto 0 0 0;
     padding:26px 22px 22px;color:#ffffff;z-index:2;
   }
-  .tnj-cat__label{
+  .tnj-mc__label{
     display:inline-block;font-size:9.5px;letter-spacing:.28em;
-    text-transform:uppercase;color:var(--tnj-cat-gold-2);
+    text-transform:uppercase;color:var(--tnj-mc-gold-2);
     margin-bottom:8px;font-weight:500;
   }
-  .tnj-cat__name{
+  .tnj-mc__name{
     font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;
     font-size:1.6rem;line-height:1.1;margin:0 0 10px;color:#ffffff;
   }
-  .tnj-cat__cta{
+  .tnj-mc__cta{
     display:inline-flex;align-items:center;gap:8px;
     font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;
-    color:#ffffff;border-bottom:1px solid var(--tnj-cat-gold);
+    color:#ffffff;border-bottom:1px solid var(--tnj-mc-gold);
     padding-bottom:3px;opacity:.85;
     transition:opacity .25s ease, color .25s ease, gap .25s ease;
   }
-  .tnj-cat__card:hover .tnj-cat__cta{
-    opacity:1;color:var(--tnj-cat-gold-2);gap:12px;
+  .tnj-mc__card:hover .tnj-mc__cta{
+    opacity:1;color:var(--tnj-mc-gold-2);gap:12px;
   }
-  .tnj-cat__cta i{font-size:10px;}
+  .tnj-mc__cta i{font-size:10px;}
 
   /* Corner number */
-  .tnj-cat__num{
+  .tnj-mc__num{
     position:absolute;top:16px;left:16px;
     width:36px;height:36px;border-radius:50%;
-    background:rgba(255,255,255,.94);color:var(--tnj-cat-navy);
+    background:rgba(255,255,255,.94);color:var(--tnj-mc-navy);
     font-family:'Cormorant Garamond',serif;font-weight:600;font-size:14px;
     display:inline-flex;align-items:center;justify-content:center;z-index:3;
     box-shadow:0 0 0 1px rgba(201,164,76,.35);
     transition:background .3s ease, color .3s ease;
   }
-  .tnj-cat__card:hover .tnj-cat__num{
-    background:var(--tnj-cat-gold);color:#ffffff;
+  .tnj-mc__card:hover .tnj-mc__num{
+    background:var(--tnj-mc-gold);color:#ffffff;
   }
 
   /* ============================================================
      COMING SOON STATE — LOCKED CARD
   ============================================================ */
-  .tnj-cat__card--soon{
+  .tnj-mc__card--soon{
     cursor:not-allowed;
-    pointer-events:none;          /* fully locked */
+    pointer-events:none;
     filter:saturate(.85);
   }
-  .tnj-cat__card--soon .tnj-cat__media img{
+  .tnj-mc__card--soon .tnj-mc__media img{
     filter:grayscale(.55) brightness(.7);
-    transform:none !important;    /* kill hover zoom */
+    transform:none !important;
   }
-  .tnj-cat__card--soon .tnj-cat__media::after{
+  .tnj-mc__card--soon .tnj-mc__media::after{
     background:linear-gradient(180deg,
       rgba(11,31,75,.45) 0%,
       rgba(11,31,75,.72) 45%,
       rgba(11,31,75,.98) 100%);
   }
-  .tnj-cat__card--soon:hover{
+  .tnj-mc__card--soon:hover{
     transform:none;
     box-shadow:0 10px 30px rgba(11,31,75,.08);
   }
-  .tnj-cat__card--soon .tnj-cat__num{
+  .tnj-mc__card--soon .tnj-mc__num{
     background:rgba(11,31,75,.85);
-    color:var(--tnj-cat-gold-2);
+    color:var(--tnj-mc-gold-2);
     box-shadow:0 0 0 1px rgba(201,164,76,.5);
   }
-  .tnj-cat__card--soon .tnj-cat__cta{
+  .tnj-mc__card--soon .tnj-mc__cta{
     opacity:.75;
-    color:var(--tnj-cat-gold-2);
+    color:var(--tnj-mc-gold-2);
     border-bottom-color:rgba(201,164,76,.5);
     cursor:not-allowed;
   }
 
   /* Top-right "Coming Soon" pill */
-  .tnj-cat__soon-pill{
+  .tnj-mc__soon-pill{
     position:absolute;top:16px;right:16px;z-index:4;
     display:inline-flex;align-items:center;gap:8px;
     padding:9px 15px;
     background:rgba(11,31,75,.95);
-    color:var(--tnj-cat-gold-2);
-    border:1px solid var(--tnj-cat-gold);
+    color:var(--tnj-mc-gold-2);
+    border:1px solid var(--tnj-mc-gold);
     border-radius:999px;
     font-size:10px;letter-spacing:.22em;text-transform:uppercase;
     font-weight:600;
     box-shadow:0 8px 20px rgba(0,0,0,.35);
     backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
   }
-  .tnj-cat__soon-pill i{
-    font-size:10px;color:var(--tnj-cat-gold-2);
+  .tnj-mc__soon-pill i{
+    font-size:10px;color:var(--tnj-mc-gold-2);
     animation:tnjSoonPulse 1.6s ease-in-out infinite;
   }
 
   /* Big centered "Coming Soon" ribbon over image */
-  .tnj-cat__soon-ribbon{
+  .tnj-mc__soon-ribbon{
     position:absolute;inset:0;z-index:3;
     display:flex;flex-direction:column;align-items:center;justify-content:center;
     gap:14px;padding:24px;text-align:center;
     pointer-events:none;
   }
-  .tnj-cat__soon-ribbon .lock{
+  .tnj-mc__soon-ribbon .lock{
     width:64px;height:64px;border-radius:50%;
     display:inline-flex;align-items:center;justify-content:center;
     background:rgba(11,31,75,.9);
-    color:var(--tnj-cat-gold-2);
+    color:var(--tnj-mc-gold-2);
     border:1px solid rgba(201,164,76,.6);
     font-size:24px;
     box-shadow:0 12px 30px rgba(0,0,0,.35);
     backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);
     animation:tnjLockFloat 3s ease-in-out infinite;
   }
-  .tnj-cat__soon-ribbon .text{
+  .tnj-mc__soon-ribbon .text{
     font-family:'Cormorant Garamond',Georgia,serif;
     font-style:italic;
     font-weight:500;
@@ -728,11 +727,11 @@ img{max-width:100%;display:block;}
     letter-spacing:.02em;
     text-shadow:0 4px 20px rgba(0,0,0,.55);
   }
-  .tnj-cat__soon-ribbon .text em{
+  .tnj-mc__soon-ribbon .text em{
     display:block;font-style:normal;
     font-family:'Montserrat',sans-serif;
     font-size:9.5px;letter-spacing:.32em;text-transform:uppercase;
-    color:var(--tnj-cat-gold-2);
+    color:var(--tnj-mc-gold-2);
     margin-top:8px;font-weight:600;
   }
 
@@ -747,135 +746,135 @@ img{max-width:100%;display:block;}
 
   /* ---------- Responsive ---------- */
   @media (max-width:980px){
-    .tnj-cat__grid{grid-template-columns:repeat(2,1fr);gap:22px;}
+    .tnj-mc__grid{grid-template-columns:repeat(2,1fr);gap:22px;}
   }
   @media (max-width:640px){
-    .tnj-cat{padding:70px 0;}
-    .tnj-cat__head{margin-bottom:40px;}
-    .tnj-cat__grid{grid-template-columns:1fr;gap:20px;}
-    .tnj-cat__name{font-size:1.45rem;}
-    .tnj-cat__body{padding:22px 20px 20px;}
-    .tnj-cat__soon-ribbon .text{font-size:1.25rem;}
-    .tnj-cat__soon-ribbon .lock{width:54px;height:54px;font-size:20px;}
+    .tnj-mc{padding:70px 0;}
+    .tnj-mc__head{margin-bottom:40px;}
+    .tnj-mc__grid{grid-template-columns:1fr;gap:20px;}
+    .tnj-mc__name{font-size:1.45rem;}
+    .tnj-mc__body{padding:22px 20px 20px;}
+    .tnj-mc__soon-ribbon .text{font-size:1.25rem;}
+    .tnj-mc__soon-ribbon .lock{width:54px;height:54px;font-size:20px;}
   }
   @media (prefers-reduced-motion:reduce){
-    .tnj-cat__card,.tnj-cat__media img,.tnj-cat__cta{transition:none;}
-    .tnj-cat__soon-pill i,
-    .tnj-cat__soon-ribbon .lock{animation:none;}
+    .tnj-mc__card,.tnj-mc__media img,.tnj-mc__cta{transition:none;}
+    .tnj-mc__soon-pill i,
+    .tnj-mc__soon-ribbon .lock{animation:none;}
   }
 </style>
 
 <!-- ============================================================
      MOTHER CATEGORY SECTION MARKUP
 ============================================================ -->
-<section class="tnj-cat" id="collections" aria-labelledby="tnjCatTitle">
-  <div class="tnj-cat__wrap">
+<section class="tnj-mc" id="collections" aria-labelledby="tnjCatTitle">
+  <div class="tnj-mc__wrap">
 
-    <div class="tnj-cat__head">
-      <p class="tnj-cat__eyebrow">Our Collections</p>
-      <h2 class="tnj-cat__title" id="tnjCatTitle">
+    <div class="tnj-mc__head">
+      <p class="tnj-mc__eyebrow">Our Collections</p>
+      <h2 class="tnj-mc__title" id="tnjCatTitle">
         Explore Our <em>Categories</em>
       </h2>
-      <div class="tnj-cat__rule"></div>
-      <p class="tnj-cat__sub">
+      <div class="tnj-mc__rule"></div>
+      <p class="tnj-mc__sub">
         From timeless gold to brilliant diamonds — discover every category
         carefully curated for elegance, purity and craftsmanship.
       </p>
     </div>
 
-    <div class="tnj-cat__grid">
+    <div class="tnj-mc__grid">
 
       <!-- 01 · Ladies Rings -->
-      <a class="tnj-cat__card" href="#rings" aria-label="Ladies Rings collection">
-        <div class="tnj-cat__media">
+      <a class="tnj-mc__card" href="#rings" aria-label="Ladies Rings collection">
+        <div class="tnj-mc__media">
           <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80"
                alt="Ladies Rings" loading="lazy" decoding="async">
         </div>
-        <span class="tnj-cat__num" aria-hidden="true">01</span>
-        <div class="tnj-cat__body">
-          <span class="tnj-cat__label">Ladies Collection</span>
-          <h3 class="tnj-cat__name">Rings</h3>
-          <span class="tnj-cat__cta">View Collection <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        <span class="tnj-mc__num" aria-hidden="true">01</span>
+        <div class="tnj-mc__body">
+          <span class="tnj-mc__label">Ladies Collection</span>
+          <h3 class="tnj-mc__name">Rings</h3>
+          <span class="tnj-mc__cta">View Collection <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
         </div>
       </a>
 
       <!-- 02 · Ladies Tops -->
-      <a class="tnj-cat__card" href="#tops" aria-label="Ladies Tops collection">
-        <div class="tnj-cat__media">
+      <a class="tnj-mc__card" href="#tops" aria-label="Ladies Tops collection">
+        <div class="tnj-mc__media">
           <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=80"
                alt="Ladies Tops" loading="lazy" decoding="async">
         </div>
-        <span class="tnj-cat__num" aria-hidden="true">02</span>
-        <div class="tnj-cat__body">
-          <span class="tnj-cat__label">Ladies Collection</span>
-          <h3 class="tnj-cat__name">Tops</h3>
-          <span class="tnj-cat__cta">View Collection <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        <span class="tnj-mc__num" aria-hidden="true">02</span>
+        <div class="tnj-mc__body">
+          <span class="tnj-mc__label">Ladies Collection</span>
+          <h3 class="tnj-mc__name">Tops</h3>
+          <span class="tnj-mc__cta">View Collection <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
         </div>
       </a>
 
       <!-- 03 · Ladies Chains -->
-      <a class="tnj-cat__card" href="#chains" aria-label="Ladies Chains collection">
-        <div class="tnj-cat__media">
+      <a class="tnj-mc__card" href="#chains" aria-label="Ladies Chains collection">
+        <div class="tnj-mc__media">
           <img src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=800&q=80"
                alt="Ladies Chains" loading="lazy" decoding="async">
         </div>
-        <span class="tnj-cat__num" aria-hidden="true">03</span>
-        <div class="tnj-cat__body">
-          <span class="tnj-cat__label">Ladies Collection</span>
-          <h3 class="tnj-cat__name">Chains</h3>
-          <span class="tnj-cat__cta">View Collection <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        <span class="tnj-mc__num" aria-hidden="true">03</span>
+        <div class="tnj-mc__body">
+          <span class="tnj-mc__label">Ladies Collection</span>
+          <h3 class="tnj-mc__name">Chains</h3>
+          <span class="tnj-mc__cta">View Collection <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
         </div>
       </a>
 
       <!-- 04 · Ladies Bracelets -->
-      <a class="tnj-cat__card" href="#bracelets" aria-label="Ladies Bracelets collection">
-        <div class="tnj-cat__media">
+      <a class="tnj-mc__card" href="#bracelets" aria-label="Ladies Bracelets collection">
+        <div class="tnj-mc__media">
           <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=800&q=80"
                alt="Ladies Bracelets" loading="lazy" decoding="async">
         </div>
-        <span class="tnj-cat__num" aria-hidden="true">04</span>
-        <div class="tnj-cat__body">
-          <span class="tnj-cat__label">Ladies Collection</span>
-          <h3 class="tnj-cat__name">Bracelets</h3>
-          <span class="tnj-cat__cta">View Collection <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        <span class="tnj-mc__num" aria-hidden="true">04</span>
+        <div class="tnj-mc__body">
+          <span class="tnj-mc__label">Ladies Collection</span>
+          <h3 class="tnj-mc__name">Bracelets</h3>
+          <span class="tnj-mc__cta">View Collection <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
         </div>
       </a>
 
       <!-- 05 · Ladies Earrings -->
-      <a class="tnj-cat__card" href="#earrings" aria-label="Ladies Earrings collection">
-        <div class="tnj-cat__media">
+      <a class="tnj-mc__card" href="#earrings" aria-label="Ladies Earrings collection">
+        <div class="tnj-mc__media">
           <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80"
                alt="Ladies Earrings" loading="lazy" decoding="async">
         </div>
-        <span class="tnj-cat__num" aria-hidden="true">05</span>
-        <div class="tnj-cat__body">
-          <span class="tnj-cat__label">Ladies Collection</span>
-          <h3 class="tnj-cat__name">Earrings</h3>
-          <span class="tnj-cat__cta">View Collection <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        <span class="tnj-mc__num" aria-hidden="true">05</span>
+        <div class="tnj-mc__body">
+          <span class="tnj-mc__label">Ladies Collection</span>
+          <h3 class="tnj-mc__name">Earrings</h3>
+          <span class="tnj-mc__cta">View Collection <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
         </div>
       </a>
 
       <!-- 06 · WATCHES — COMING SOON (locked) -->
-      <div class="tnj-cat__card tnj-cat__card--soon"
+      <div class="tnj-mc__card tnj-mc__card--soon"
            role="group"
            aria-label="Watches collection — Coming Soon"
            aria-disabled="true">
 
-        <div class="tnj-cat__media">
+        <div class="tnj-mc__media">
           <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=800&q=80"
                alt="Watches — coming soon"
                loading="lazy" decoding="async">
         </div>
 
-        <span class="tnj-cat__num" aria-hidden="true">06</span>
+        <span class="tnj-mc__num" aria-hidden="true">06</span>
 
         <!-- Top-right pill -->
-        <span class="tnj-cat__soon-pill">
+        <span class="tnj-mc__soon-pill">
           <i class="fa-solid fa-clock" aria-hidden="true"></i> Coming Soon
         </span>
 
         <!-- Centered ribbon -->
-        <div class="tnj-cat__soon-ribbon" aria-hidden="true">
+        <div class="tnj-mc__soon-ribbon" aria-hidden="true">
           <span class="lock"><i class="fa-solid fa-lock"></i></span>
           <span class="text">
             Coming Soon
@@ -883,10 +882,10 @@ img{max-width:100%;display:block;}
           </span>
         </div>
 
-        <div class="tnj-cat__body">
-          <span class="tnj-cat__label">Signature Timepieces</span>
-          <h3 class="tnj-cat__name">Watches</h3>
-          <span class="tnj-cat__cta">
+        <div class="tnj-mc__body">
+          <span class="tnj-mc__label">Signature Timepieces</span>
+          <h3 class="tnj-mc__name">Watches</h3>
+          <span class="tnj-mc__cta">
             <i class="fa-solid fa-lock" aria-hidden="true"></i> Launching Soon
           </span>
         </div>
