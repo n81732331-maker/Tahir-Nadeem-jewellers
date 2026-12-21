@@ -17,7 +17,7 @@
 
   /* ---------- Config ---------- */
   var CONFIG = {
-    logo:       'https://freeimage.host/UmBD2G6Z',
+    logo:       'https://iili.io/uwdioAmC.jpg',
     phone:      '+923131701029',
     phoneLabel: '0313 1701029',
     facebook:   'https://www.facebook.com/p/Tahir-Nadeem-Jewellers-TNJ-100057260208189',
